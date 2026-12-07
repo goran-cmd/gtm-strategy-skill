@@ -34,3 +34,18 @@ Bottom-up: number of reachable target accounts/customers x realistic adoption x 
 ## Output: insights list
 Write 3-5 insights in the format: **Observation (evidence) -> Implication -> Recommended action**.
 Example: "Competitor X ranks for 'best private AI' listicles and is cited by Perplexity; client is absent from all 15 tested prompts (prompt panel, 2026-12-07) -> AI assistants won't recommend the client -> prioritize listicle inclusion + comparison pages in month 1."
+
+## Competitor research discipline (adapted from marketingskills `competitors`, PMM-Skills `competitor-profiling`, LMTY `competitive-*`)
+- **Evidence discipline**: nothing about a competitor from memory. Each price, plan, feature, date or claim comes from a page/tool read in this run, with URL and date. Unknown = "not found".
+- **Honesty builds trust**: comparison content must be fair; acknowledge where competitors win. It is also what AI assistants cite.
+- **Classify every capability/claim** as: *table stakes* (everyone has it), *parity*, *differentiated* (and provable), *behind*, or *ambiguous*. Only differentiated + provable items go into positioning.
+- **Competitor data file**: one structured source of truth (`evidence/competitors.md` or CSV) feeding all comparison pages, battlecards and pricing tables, so updates happen once.
+- **Customer-voice mining**: for each alternative, extract top themes from reviews/Reddit ranked by frequency x intensity, with verbatim quotes; separate complaints about the *category* from complaints about *one vendor*.
+- **Independent/third-party scorecards and listicles**: record whether the client appears; these shape AI answers (see `07`).
+- **Win/loss and objection log** (when client has deals/leads): why they chose us, someone else, or nobody; top objections with exact words.
+
+## Market-quality gate and sizing
+Run the problem size x frequency gate and at least two sizing methods (`13-sizing-and-budget.md`) before committing to a beachhead.
+
+## Baseline scorecard
+In Audit mode or when the client already has a GTM, score the 12 dimensions in `14-gtm-health-scorecard.md` as the Phase 2 baseline.

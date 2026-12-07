@@ -54,3 +54,16 @@ Positioning defines how a product is the best in the world at delivering some va
 
 ## Testing messaging
 - 5-10 customer conversations ("what do you think this is? who is it for?"), 5-second tests, landing-page A/B, paid social ad message tests, outbound reply rates by angle. Decide on a metric before testing.
+
+## Positioning stress-test (run before approval; adapted from PMM-Skills `positioning-strategy`)
+1. **Copy test**: could the strongest competitor sincerely say this? If yes, narrow it.
+2. **Proof test**: is every differentiator backed by something a skeptical buyer can verify (demo, audit, data, customer, open code)? Unproven = Assumed; plan how to prove it.
+3. **Trade-off statement**: write what the client chooses NOT to be/serve ("we are not the cheapest, not for teams needing GPT-only models"). Positioning without a trade-off is a wish list.
+4. **Customer-words test**: show the one-liner to 5 target customers; ask them to restate it and name the alternative they compare it to.
+5. **Consistency check**: homepage, About, LinkedIn, app store, directories, pitch deck, sales emails say the same thing; list contradictions.
+6. **Derivation trace**: for every claim in the messaging house, point back to the evidence row it came from.
+
+Common failure modes: category too broad, listing features instead of value, "AI-powered" sameness, differentiator the market does not care about, proof claims running ahead of public evidence (technical audiences punish this), trend used as a substitute for a differentiator.
+
+## Product lines
+If the client has several products (e.g., self-serve app + team plan + developer SDK), write one positioning canvas per line plus a one-page **portfolio map** showing who each line is for and how they feed each other. Never force one message across audiences with different buyers.

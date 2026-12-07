@@ -23,3 +23,18 @@
 - **Pillar 3:** attribute -> value -> proof
 - **Top objections & answers:**
 - **Words to use / avoid:**
+
+## Trade-offs (what we choose NOT to be / serve)
+-
+
+## Stress-test (references/04, references/11)
+| Test | Result | Fix |
+|---|---|---|
+| Copy test (could the strongest competitor say it?) | | |
+| Proof test (verifiable by a skeptic?) | | |
+| Customer-words test (5 target customers restate it) | | |
+| Consistency across site, profiles, directories, deck | | |
+
+## Derivation trace
+| Claim | Evidence row / source | Label |
+|---|---|---|

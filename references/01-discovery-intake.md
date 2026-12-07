@@ -4,6 +4,7 @@
 Collect enough context to make focused choices. Discovery is not a formality: most bad GTM strategies come from a wrong goal or a wrong assumption about who buys.
 
 ## Sequence
+0. **Product-line inventory first** (see `12-engagement-workspace.md`): crawl sitemap, nav, footer, pricing, docs subdomains, app stores, GitHub org, LinkedIn. List every product/offer/audience and its motion before forming any hypothesis. Re-verify any earlier claim about the client (e.g., 'no team plan') against the live source before reusing it.
 1. **Desk research before the call** (30-60 min): website, pricing, docs/blog, socials, reviews, job posts, founder posts, Ahrefs/DataForSEO snapshot, a quick AI-assistant check ("What is the best [category] for [use case]?"). Arrive with hypotheses.
 2. **Intake questionnaire** (`templates/client-intake-questionnaire.*.md`) sent 2-3 days before the kickoff.
 3. **Kickoff workshop** (60-90 min) with the decision-maker(s). Confirm the goal, constraints, and how success will be judged.
@@ -59,3 +60,8 @@ Source: Rob Fitzpatrick, *The Mom Test* (https://www.momtestbook.com/), Bob Moes
 5. Key assumptions to test (ranked by risk)
 6. Data available / missing
 7. Next steps
+
+## Intake etiquette (from founder-skill conventions)
+- Read saved context first; ask only what is missing, in ONE batch; state what you already found so the client knows you looked.
+- For partial answers, proceed and list assumptions at the top ("Assumption: ...") instead of blocking.
+- Capture customer language verbatim; log it in `context.md`.

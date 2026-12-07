@@ -1,0 +1,26 @@
+{
+  "should_trigger": [
+    "Napravi mi GTM strategiju za klijenta koji prodaje kozmetiku online",
+    "Create a go-to-market plan for my B2B SaaS launching next quarter",
+    "Who is our ICP and how should we position against HubSpot?",
+    "We need a 90-day launch plan for a new dental clinic location",
+    "How do we get ChatGPT and Perplexity to recommend our product?",
+    "Review our pricing tiers and packaging for an AI app",
+    "Pozicioniranje i poruke za novu uslugu, plus koji kanali prvo?",
+    "Audit our marketing: what's working, what to fix first?"
+  ],
+  "should_not_trigger": [
+    "Fix the TypeScript error in checkout.tsx",
+    "Write a cold email to John at Acme (single message, no strategy)",
+    "Translate this contract to Serbian",
+    "Summarize this PDF",
+    "Generate a logo for my bakery",
+    "Resize these images to 800px",
+    "What's the weather in Belgrade tomorrow?",
+    "Debug why my WooCommerce cart fails on checkout"
+  ],
+  "near_miss_expected_other_skill": [
+    "Do a technical SEO audit of my site and list all broken links (a technical SEO skill fits better)",
+    "Write 10 Instagram captions for this product (a social copy skill fits better)"
+  ]
+}

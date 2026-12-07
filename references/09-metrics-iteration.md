@@ -35,3 +35,9 @@ Share of AI voice (prompt panel), AI referral sessions + conversions (GA4 channe
 ## PMF signals (early-stage)
 - Sean Ellis test: share of active users who would be "very disappointed" without the product (pmfsurvey.com; Superhuman's PMF engine write-up: https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/)
 - Flattening retention curves by cohort, organic/word-of-mouth share rising.
+
+## Retros and learnings
+Use `templates/experiment-and-retro-log.md`. Compare goal vs actual with sources; separate observation from interpretation; end every retro with repeat / change / stop and owners. Append durable lessons to the **Learnings log** in `context.md` so the next engagement phase and future clients (with permission, anonymised) benefit.
+
+## When rates are computed
+Divide only by cohorts whose observation window has closed (a trial still inside its window is *pending*, not failed). State the window next to every rate.

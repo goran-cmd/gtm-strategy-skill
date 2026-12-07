@@ -2,7 +2,21 @@
 
 > **How this example was produced:** by following `SKILL.md` phases 1-8 using desk research only (no client interview yet), on 2026-12-07. Delivered in **English** because Wisp sells globally in English (site also has a German landing page); for a Serbian-language deliverable, translate per the language rule. Everything not sourced is labelled **Hypothesis**. Ahrefs figures are **estimates** pulled 2026-12-07 (US database unless noted; CPC converted from cents to USD).
 
-**Prepared by:** Sygnific | **Date:** 2026-12-07 | **Version:** 1.0 (desk-research draft) | **Mode:** Full engagement, pre-interview
+**Prepared by:** Sygnific | **Date:** 2026-12-07 | **Version:** 1.1 (desk-research draft, revised with skill v1.1) | **Mode:** Full engagement, pre-interview
+
+> **What changed vs v1.0 of this example (dry-run of skill v1.1):** (1) the new mandatory *product-line inventory* step found that v1.0 had missed two of Wisp's three commercial lines - **Wisp for Teams** (sales-led, `/booking`) and **Wisp Embed** (SDK for platforms, `/embed`, docs, AGPL-3.0 repo) - and had wrongly stated there was "no team plan" and "no sales motion"; the motion is now **hybrid**. (2) New *Inputs and assumptions* table and Sourced/Assumed/Gap labels. (3) New market-quality gate and search-led sizing, which shows category search alone cannot carry a $20-50/month product in 90 days. (4) New deterministic readiness check (`scripts/ai_readiness_check.py`) results. (5) Positioning stress-test and trade-offs. (6) 12-dimension health scorecard.
+
+## 0. Inputs and assumptions
+| Item | What was used, missing or assumed | Label |
+|---|---|---|
+| usewisp.io, /private-ai, /transcripts, /runtime, /booking, /embed, docs.usewisp.io, docs.embed.usewisp.io (2026-12-07) | Used: product lines, claims, pricing, FAQ | Sourced |
+| Ahrefs (US DB, 2026-12-07) | Used: keyword volumes/KD/CPC, traffic estimates | Sourced (estimates), Medium |
+| scripts/ai_readiness_check.py run 2026-12-07 | Used: crawler rules, sitemap, schema, canonical facts | Sourced, High |
+| LinkedIn company/CEO posts | Used: team size, launch dates | Sourced, Medium |
+| Wisp user counts, conversion, retention, CAC, revenue | Missing. All funnel rates in sizing are placeholders | Gap |
+| Activation event definition | Missing. "First verified chat on a file" is proposed | Assumed |
+| Which product line currently earns revenue | Missing | Gap |
+| Competitor prices (Maple, Confer) | Taken from a competitor-authored page, not vendor pages | Sourced, Low |
 
 ---
 
@@ -12,15 +26,26 @@
 - **Goal (proposed, to confirm):** reach a repeatable acquisition engine for self-serve paid users within 90 days; establish baselines in the first 30 days and set numeric targets from them.
 - **Beachhead (Hypothesis):** *privacy-conscious technical operators* - startup founders/executives and engineers (crypto/web3 and security-minded tech first) who already use AI agents daily and handle confidential data (code, cap tables, board calls, client contracts).
 - **Positioning line:** *Wisp is the private AI agent for confidential work: it works on your files, calls and accounts like ChatGPT or Claude - but nobody, not even Wisp, can read, store or train on your data, and you can verify it.*
-- **Motion:** product-led (free tier -> Starter/Professional/Max), with a later team plan for small professional firms.
+- **Motion: hybrid, by product line.** Wisp Desktop = product-led (Free/Starter/Professional/Max). Wisp for Teams = sales-assisted (demo-led: "bring your security lead"), fed by product-qualified leads from Desktop. Wisp Embed = sales-led/developer-led for platforms (fintech, HR/payroll, health, legal, tax). Rejected: pure PLG for all three (Teams and Embed need security review and a scoped integration) and pure sales-led (Desktop ACV of $20-200/month cannot fund it).
 - **Priority channels (Bullseye top 3):** (1) SEO + AEO (comparison/alternative/"is X safe" pages, listicle and scorecard inclusion), (2) agent ecosystems & developer communities (Hermes/OpenClaw users, MCP, GitHub, Reddit, Hacker News), (3) founder-led content + "verifiable privacy" PR (proof assets: open-sourced builds, third-party audit, leak tracker).
-- **Pricing:** keep Free / $20 / $50 / $200 + prepaid credits; make allowances concrete, add a dedicated pricing page, annual billing and a Team plan (Hypothesis-driven tests).
+- **Pricing:** keep Free / $20 / $50 / $200 + prepaid credits; make allowances concrete, add a dedicated pricing page and annual billing for Desktop; publish a clear Teams pricing/pilot path (today it is demo-only); test per-seat pooled-credit pricing.
 - **Biggest gaps found:** near-zero organic search footprint (Ahrefs: DR 14, ~39 est. organic visits/month, 1 ranking keyword) while the category has low-difficulty demand; Wisp is **absent** from the third-party "best private AI" comparisons that shape AI answers; proof claims are slightly ahead of public evidence (FAQ says binaries are open-source; docs say "we'll open-source it soon").
+- **Open decision (Gap):** which of the three lines is the revenue priority for the next 90 days. This plan treats Desktop as the volume/learning engine and Teams as the monetisation path, and runs Embed as a separate founder-led track so it does not dilute the Desktop message.
 - **Decisions needed from Wisp:** confirm beachhead; commit to open-sourcing/attestation transparency timeline; approve comparison-page program; decide paid-search policy (competitor-brand bidding).
 
 ---
 
 ## 2. Situation & market insights
+
+### 2.0 Product-line inventory (Sourced, 2026-12-07)
+| Line | Audience | Motion | Price signal | URL |
+|---|---|---|---|---|
+| Wisp Desktop (Mac, Windows, Linux; mobile mentioned on /booking) | Individuals and professionals with confidential work | Self-serve PLG | Free / $20 / $50 / $200 per month + credits | https://usewisp.io/ |
+| Private notetaker (feature + landing page, main paid-search page) | Founders, execs, legal, HR, research | Self-serve | Part of Desktop plans | https://usewisp.io/transcripts |
+| Wisp Runtime (CLI, `wisp serve`, schedules, Telegram/Slack) | Developers, agent builders | Self-serve, credits-only billing | Prepaid credits, per-token prices | https://usewisp.io/runtime |
+| Wisp for Hermes (plugin) | Hermes Agent users | Developer / ecosystem | Uses Wisp balance | https://github.com/ConfidentialCrabComputing/wisp-hermes-plugin |
+| **Wisp for Teams** | Companies whose security/IT/legal must approve AI ("bring your security lead") | **Sales-assisted: Book a demo, pilot plan for one team** | Not public | https://usewisp.io/booking |
+| **Wisp Embed** (SDK, React panel, MCP/Client Tools, per-customer private memory; open-source repo AGPL-3.0) | Platforms in payments/fintech, HR/payroll, health, legal, tax | **Sales/developer-led: Book a demo, scoped integration** | Not public | https://usewisp.io/embed ; docs https://docs.embed.usewisp.io ; https://github.com/ConfidentialCrabComputing/wisp-embed |
 
 ### 2.1 Company snapshot (public sources)
 | Item | Finding | Source |
@@ -70,6 +95,8 @@
 - **Paid search active**: 36 paid keywords, ~871 est. paid visits/month across 10 landing pages. Top paid page `/transcripts` (21 keywords, top keyword "granola ai", ~734 visits), then `/private-ai` (top "private ai", ~88) and `/de/private-ai` (top "ki datenschutz", ~46) - i.e., Wisp is testing a notetaker wedge and a DACH angle.
 - Benchmarks (organic visits/month est.): privatemode.ai ~1,859; confer.to ~646; maple.ai ~129 (likely understated - possible recent domain change; verify).
 
+**Deterministic readiness check** (`scripts/ai_readiness_check.py usewisp.io --pages 4`, 2026-12-07, Sourced/High): robots.txt allows all crawlers (including AI bots) except `/keystatic` and `/api/`; sitemap.xml has 22 URLs with `lastmod`; **no llms.txt** (optional/experimental); the 4 pages checked (/, /embed, /blog, /runtime) are server-rendered with one H1 and a meta description each; **none has JSON-LD structured data**; the homepage has **no canonical tag**. Flags to review, not automatic defects: add Organization + SoftwareApplication schema and a canonical on the homepage.
+
 ### 2.5 AI-answer & third-party landscape
 - Wisp was **not mentioned** (text search of the page, 2026-12-07) in: Maple's "Best Private AI Chatbot and Assistant Apps in 2026" (https://maple.ai/blog/best-private-ai-chat-apps), isitprivate.ai's 25-setup landscape (https://isitprivate.ai/), locul.ai's private AI chat guide (https://locul.ai/guides/private-ai-chat), and zoan.space's 21-provider confidential-AI scorecard (https://zoan.space/llm-verification/confidential-ai.html).
 - These pages are exactly the kind of sources AI assistants cite for "best private AI" questions. **Next step:** run the 30-prompt panel (Section 6.3) across ChatGPT, Perplexity, Gemini, Google AI Mode and Claude to baseline share of AI voice.
@@ -80,6 +107,17 @@
 3. **Wisp's differentiation vs other enclave apps is the *agent*, not the chat** - Maple/Confer are positioned as private chat; Wisp has a local agent with files, connectors, skills, schedules, notetaker and runtime/Hermes integration -> **frame Wisp as the "private AI agent", not another private chatbot.**
 4. **Trust claims must stay ahead of skeptics** - the FAQ says attestations verify against "published, open-source binaries", while the TEE doc says "We'll open-source it soon"; homepage model names differ between sections (e.g., GLM 5.2 vs 5.3) -> technical audiences notice -> align copy with docs and ship open-source builds before heavy PR.
 5. **Paid search is already the main traffic source and leans on a competitor brand** ("granola ai") -> verify conversion quality and trademark-policy risk before scaling; shift budget to category and "alternative" terms if CAC is not better.
+
+6. **Search alone cannot carry Desktop revenue in 90 days (new, from sizing).** See 2.7. -> Use search as the compounding asset and learning engine, but monetise through Teams (higher value per account) and keep Embed on a founder-led track.
+
+### 2.7 Market-quality gate and search-led sizing (new in v1.1)
+- **Gate:** the problem (confidential data leaking via AI) is *large* when it happens and *frequent* for heavy AI users -> best quadrant (Assumed, Medium; confirm in interviews). Weak spot: individual consumers (small, infrequent perceived problem) -> deprioritised.
+- **Market definition:** private AI agent for confidential work, US/EU English-speaking professionals and companies; self-serve $20-200/month; Teams/Embed priced per account (unknown).
+- **Search-led SOM for Desktop, category terms only** (Ahrefs US, 2026-12-07): private ai 5,700 + private llm 2,100 + chatgpt privacy 700 + confidential ai 350 + private ai chat 100 = **8,950 searches/month** (Sourced, Medium; terms may overlap).
+  - Page-one click share 5-15% (Assumed) -> **~450-1,340 visits/month**.
+  - Visit -> signup 3-8% (Assumed) -> **~13-107 signups/month**.
+  - Free -> paid 2-5% (Assumed) -> **~0.3-5 new paid users/month** (about $6-250 new MRR/month at $20-50).
+- **Implication:** category terms are cheap to rank for but small; they will not move revenue within 90 days. Broader demand ("chatgpt alternative" 23,000; "ai note taker" 16,000; "granola ai" 34,000) is larger but less qualified; agent-ecosystem demand ("hermes agent" 67,000) is high-difficulty. **Decision:** keep the SEO/AEO program (it compounds and shapes AI answers) but weight the 90-day revenue plan to Teams pilots and Embed conversations, and measure activation, not traffic. All funnel rates are placeholders until Wisp shares data (Gap).
 
 ---
 
@@ -96,7 +134,9 @@
 | Word-of-mouth / strategic fit (10%) | 5 | 3 | 4 | 3 | 3 |
 | **Weighted (1-5)** | **4.7** | **3.7** | **4.1** | **2.9** | **3.6** |
 
-**Beachhead: A (technical operators), with C as a tightly linked sub-segment** (many are the same people). **Next segment: B (small professional firms)** once team plan, DPA and admin controls exist.
+**Additional segments from the product-line inventory (Assumed, to validate):** F = security-conscious teams of 20-500 people (law, finance, consulting, crypto) where a security lead must approve AI -> buyer of **Wisp for Teams**; G = product/engineering leads at platforms holding sensitive customer data (fintech, HR/payroll, health, legal, tax) -> buyer of **Wisp Embed**. Both are scored qualitatively as high pain and ability to pay, but slower to reach and to prove (security review, pilot). They stay on the list (Gap: no proof yet) and are worked as separate tracks.
+
+**Beachhead for the self-serve engine (segment + use case): A (technical operators) using AI on confidential material - code, cap tables, board decks, contracts and calls - with C as a tightly linked sub-segment** (many are the same people). **Next segment: B/F (professional firms and security-led teams) via Wisp for Teams** - the demo-led offer already exists; what is missing is a public pilot path, a security/DPA page and Teams pricing.
 
 ### 3.2 ICP card - Technical operator (beachhead)
 - **Who:** founders, C-level and senior engineers at 5-200-person tech companies, over-indexed in crypto/web3, fintech, security and AI-native startups; heavy daily AI users; macOS/Linux.
@@ -134,6 +174,8 @@
 
 **Canonical one-liner (site, LinkedIn, directories, press, AI answers):** *Wisp is a verifiably private AI agent for confidential work - nobody, including Wisp, can read, store or train on your data.*
 
+**Trade-offs (what Wisp chooses not to be):** not GPT/Claude-quality-guaranteed (open-weight models only), not mobile-first, not HIPAA/BAA-ready today, not the cheapest private chat. **Stress-test (v1.1):** *Copy test* - Maple and Confer can both claim "nobody can read your chats", so the agent + local-first + notetaker + runtime combination must carry the differentiation (pass, if the agent frame is used). *Proof test* - differentiators are verifiable via the attestation view; "open-source binaries" is **not yet fully backed** by the docs ("we'll open-source it soon") -> fix before PR. *Consistency* - homepage copy names "GLM 5.2" in one section and "GLM 5.3" in the model list (Sourced, fetched 2026-12-07).
+
 ### 4.2 Messaging house
 - **Value proposition:** "AI for things you can't afford to leak" (keep - it's strong and specific).
 - **Pillar 1 - Does the work, privately.** Local agent that reads your files, uses your tools and runs your skills, with your approval. Proof: approval prompts, audit log (`wisp audit`), skills/connectors demo.
@@ -157,12 +199,12 @@
 **Assessment**
 - Price points align with the market: $20 matches Maple Pro and mainstream assistant entry tiers; Confer is $34.99 (per Maple's comparison - verify).
 - Value metric (usage allowance + credits) fits inference economics.
-- Gaps: no standalone `/pricing` page (returns 404 - pricing only on homepage), allowances are relative ("3x Starter limits") rather than concrete, no annual option visible, no team plan.
+- Gaps: no standalone `/pricing` page (returns 404 - pricing only on homepage), allowances are relative ("3x Starter limits") rather than concrete, no annual option visible, and no public Teams price (Teams is demo-only via /booking; Embed likewise).
 
 **Recommendations**
 1. Create `/pricing` with concrete allowance examples (e.g., "about N long chats or N hours of call notes per week" - derive from real usage data), plan comparison, FAQ, and credits explanation. Also helps SEO/AEO ("wisp pricing", "private ai pricing").
 2. **Annual billing** (test a discount band, e.g., 15-20%, Hypothesis).
-3. **Team plan** (next segment): per-seat + pooled credits, centralized billing, admin policy (tool permissions), DPA template, security page. Price-test with 10 professional-firm prospects (Van Westendorp + real pilot invoices).
+3. **Wisp for Teams pricing path**: keep demo-led but publish a pilot structure (one team, fixed term) and a starting price band; test per-seat + pooled credits, central billing, admin tool-permission policy, DPA template and security page. Validate with 10 security-led prospects (pilot invoices beat surveys).
 4. Keep Free generous enough to experience one "aha" (a verified private chat on a real file + one call summary) - measure activation before tightening.
 5. Developer/agent path: highlight credits-only usage for Runtime/Hermes (already supported) in a "For developers" pricing block.
 
@@ -173,9 +215,10 @@
 ## 6. Channel strategy
 
 ### 6.1 Motion & Four Fits
-- **PLG** fits: individual adoption, card payment, $20-200 ACV, fast time-to-value.
+- **PLG** fits Desktop: individual adoption, card payment, $20-200 ACV, fast time-to-value.
+- **Sales-assisted** fits Teams (security review, "bring your security lead") and **sales/developer-led** fits Embed (scoped integration, MCP tools mapped with the customer).
 - Channel <-> model: low ACV -> no outbound sales team now; channels must be low-CAC and compounding (search, communities, ecosystems, word of mouth).
-- Later: product-led sales for firms (team plan) once 3+ users per company appear (PQL signal).
+- Handoff rule (Assumed): a company with 3+ active Desktop users, or a work-domain signup that uses connectors/notetaker 2+ weeks, becomes a Teams lead (PQL). Embed leads come from developer docs/demos, GitHub and founder outreach, not from Desktop.
 
 ### 6.2 Bullseye (outer -> inner ring)
 | Channel | Idea for Wisp | Ring |
@@ -193,7 +236,7 @@
 | Social & display ads | Retargeting only | Outer |
 | Email | Onboarding + lifecycle (activation, upgrade, win-back) | Supporting (not acquisition) |
 | Viral | Shareable "verification receipt"; referral credits | Middle |
-| Sales | Not yet (team plan later) | Outer |
+| Sales | Demo-led for Teams and Embed (book-a-demo exists); founder-led outbound to 20 target accounts per line | Middle (new in v1.1) |
 | Offline ads, trade shows, offline events | Not now | Outer |
 
 **Inner-ring tests (weeks 2-8):**
@@ -203,6 +246,8 @@
 
 ### 6.3 SEO / GEO / AEO plan
 **Question set (30 prompts, run monthly, 3 runs each, ChatGPT / Perplexity / Gemini / Google AI Mode / Claude):** examples - "What is the most private AI assistant?", "Private alternative to ChatGPT for confidential documents", "Is ChatGPT safe for client contracts?", "Is Claude safe for company code?", "Maple AI vs Confer vs Wisp", "AI notetaker without a bot that keeps audio on my device", "How do I use AI agents without leaking API keys?", "Private AI for lawyers", "What is a TEE in AI and which apps use it?", "Best Granola alternative for confidential calls", plus German variants ("KI Datenschutz Alternative zu ChatGPT").
+
+**Query fan-out clusters (plan topics, not keywords):** for "most private AI assistant" cover definition (what is a TEE / attestation), alternatives (Maple, Confer, local models), price, safety/risk ("is ChatGPT/Claude safe for client contracts"), how-to (verify a receipt, connect Gmail privately), regulated-profession variants (lawyers, accountants), and objections (open-model quality, startup trust). One owning page or section per cluster member.
 
 **On-site pages (priority order):**
 1. `/pricing` (concrete allowances, FAQ)
@@ -241,6 +286,8 @@ Launch moment: **"Wisp Runtime + verifiable builds" launch week** in late Januar
 | 3 | Off-site | Outreach to isitprivate.ai, zoan.space, locul.ai + 10 listicle authors | Sygnific | Replies logged |
 | 4 | Ecosystem | Hermes/agent-security guide + OpenClaw integration scoping; MCP directory listings | Wisp | Listings live |
 | 4 | Paid | Paid-search audit + restructure | Sygnific | New structure live |
+| 2 | Teams | Add a public pilot page and security/DPA page to /booking flow; define PQL rule and handoff | Wisp | Page live; PQL list weekly |
+| 3 | Embed | Founder-led outreach to 20 platforms in fintech/HR/health/legal/tax using the live demos as the opener; log replies | Wisp | Reply rate + demos booked |
 
 ### Days 31-60 (2027-01-13 -> 2027-02-11): Launch & learn
 | Week | Workstream | Task | Owner | KPI |
@@ -256,7 +303,7 @@ Launch moment: **"Wisp Runtime + verifiable builds" launch week** in late Januar
 | Week | Workstream | Task | Owner | KPI |
 |---|---|---|---|---|
 | 9-10 | Scale | Double down on best inner-ring channel; cut weakest | Wisp + Sygnific | Cost per activated user |
-| 10 | Next segment | 10 professional-firm discovery calls; team-plan pricing test | Wisp | Pilot LOIs |
+| 10 | Teams / next segment | 10 security-led discovery calls; Teams pilot pricing test | Wisp | Pilot LOIs |
 | 11 | SEO | Notetaker + agent-security cluster pages | Sygnific | Indexed |
 | 12 | Review | Quarterly review; plan v2 | All | Approved |
 
@@ -282,6 +329,23 @@ Launch moment: **"Wisp Runtime + verifiable builds" launch week** in late Januar
 
 ---
 
+### Health scorecard (12 dimensions, scored from public materials only; rationale first)
+| # | Dimension | Rationale (Sourced unless stated) | Score |
+|---|---|---|---|
+| 1 | Positioning clarity | Sharp, repeated "AI for things you can't afford to leak"; different framing per page (desktop vs notetaker vs embed) | 4 |
+| 2 | Customer knowledge | Use cases listed; no research or customer language visible (Gap) | 2 |
+| 3 | Offer & pricing | Desktop public and clear; Teams/Embed hidden; allowances relative | 3 |
+| 4 | Website conversion path | Clear CTAs (download / book a demo); strong proof visuals | 4 |
+| 5 | Search & AI visibility | ~39 est. organic visits, absent from third-party scorecards, no schema | 1 |
+| 6 | Proof & reputation | Attestation is real proof; testimonials intentionally blank; no public reviews found | 2 |
+| 7 | Channel fit | Paid search leaning on competitor brand; ecosystem posts started | 2 |
+| 8 | Lifecycle & retention | Not observable (Gap) | 1 |
+| 9 | Sales / booking process | Book-a-demo page exists for Teams and Embed; process unknown | 3 |
+| 10 | Analytics & attribution | Consent-mode gtag present on /booking; setup unknown (Gap) | 2 |
+| 11 | Partnerships / ecosystem | Hermes plugin, Phala/Tinfoil infrastructure ties, MCP | 3 |
+| 12 | Team & capacity | ~5 people on LinkedIn; capacity unknown | 2 |
+Total 29/60 (scored from public materials; shape: strong narrative and product, weak distribution and measurement).
+
 ## 9. Risks, assumptions & open questions
 | Assumption / risk | Impact | Test / mitigation | Owner |
 |---|---|---|---|
@@ -293,7 +357,7 @@ Launch moment: **"Wisp Runtime + verifiable builds" launch week** in late Januar
 | Regulated buyers need DPA/BAA/SOC 2 | Medium | Team plan roadmap; do not target HIPAA terms until ready | Wisp |
 | Larger players (Maple, Proton, mainstream assistants) copy agent features | Medium | Speed on agent ecosystem + proof; community moat | Wisp |
 
-**Open questions for Wisp:** current user/paid counts and retention; activation event definition; paid-search conversion data; open-source release timeline; target geographies (US vs EU/DACH vs Serbia/region); appetite for a team plan in H1 2027; budget and in-house capacity for content.
+**Open questions for Wisp:** current user/paid counts and retention; activation event definition; paid-search conversion data; open-source release timeline; target geographies (US vs EU/DACH vs Serbia/region); which of Desktop / Teams / Embed is the revenue priority and what each earns today; Teams and Embed pricing and pilot terms; appetite to publish them; budget and in-house capacity for content.
 
 ## 10. Sources
 - Wisp site & docs: https://usewisp.io/ ; https://usewisp.io/private-ai ; https://usewisp.io/transcripts ; https://usewisp.io/runtime ; https://docs.usewisp.io/ ; https://docs.usewisp.io/how-it-works/tee ; https://docs.usewisp.io/billing ; https://usewisp.io/blog/is-chatgpt-safe ; https://usewisp.io/blog/wisp-for-hermes-keep-your-model-protect-your-mc-ps ; https://usewisp.io/sitemap.xml (all accessed 2026-12-07)

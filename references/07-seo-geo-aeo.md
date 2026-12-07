@@ -44,3 +44,26 @@
 ## What NOT to do
 - Mass AI-generated pages with no original value (Ethan Smith reports AI-generated content does not work well; Google's helpful-content guidance).
 - Fake reviews, astroturfed Reddit posts, hidden text for LLMs, misleading comparison claims.
+
+## Query fan-out (plan topics, not single keywords)
+Google documents "query fan-out": its AI features issue a set of concurrent, related queries to build an answer (https://developers.google.com/search/docs/appearance/ai-features). Other assistants behave similarly. Implication: for each core question, brainstorm 5-10 related sub-questions (definition, alternatives, price, safety/risk, how-to, local variants, objections) and make sure one owning page or section covers each. Cover the topic cluster, not just the head term. When possible, inspect what an assistant actually searched (many assistants show their searches) and log those queries as new prompts.
+
+## Deterministic check + judgment (two halves)
+1. **Deterministic**: run `python3 scripts/ai_readiness_check.py <url> --pages 5 --json gtm/<client>/evidence/readiness.json`. It reports robots.txt rules per AI/search crawler, sitemap, llms.txt, title/meta/canonical/lang/h1/JSON-LD per page, and a server-rendered signal. It reports facts only; it does not score content. Treat flags as "to review", not automatically as defects (e.g., a missing canonical or JSON-LD is only a problem if it matters for the page type; some bots may be blocked intentionally).
+2. **Judgment** - read 3-5 key pages as if you were an AI assistant looking for something to cite. Write the rationale first, then score 0-5:
+   - **Answer readiness**: is the direct answer in the first paragraph? (0 = promotional, 5 = definition-first, FAQ/Q&A throughout)
+   - **Quotability**: can a short self-contained passage be lifted as-is? (roughly 40-60 words is a common rule of thumb, not a verified threshold) tables, lists, answer blocks
+   - **Evidence density**: named sources, dated facts, numbers, original data vs adjectives
+   - **Entity clarity**: who/what/where is stated consistently (brand, category sentence, location, authors, credentials)
+   - **Depth & coverage**: sub-questions covered (fan-out), comparison and objection content
+   - **Freshness & trust**: dates updated, authorship, reviews/third-party proof
+   Do not quote vendor "X times more citations" statistics unless you have the primary study; if you cite one, give the source and year.
+
+## Local / clinic audit dimensions (adapted from claude-seo `seo-local`; no weights copied)
+Google Business Profile completeness (categories, services, hours, photos, Q&A, posts) - reviews (count, rating, velocity, owner replies) - local on-page (service x city pages, doctors/credentials, prices) - NAP consistency and citations - local schema (LocalBusiness/MedicalClinic) - local links and mentions. Add AI-answer check: "best [service] in [city]" prompts in Serbian and English.
+
+## E-commerce audit dimensions
+Feed quality (titles, GTIN/brand, availability, price accuracy, Merchant Center diagnostics) - category pages with buying guides - Product/Offer/Review schema - faceted-navigation indexation control - page speed/mobile - comparison and "best X for Y" content - reviews - marketplace presence - AI-answer check for product-category prompts.
+
+## Guard against false fixes
+Before recommending a fix, confirm the problem exists in the data (live HTML, GSC, crawl). Recommendations that "fix" something already fine are the most common failure of automated SEO skills (aleclindz/seo-skill-bench measures this as "trap avoidance").

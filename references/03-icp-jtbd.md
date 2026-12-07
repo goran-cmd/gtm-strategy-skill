@@ -33,7 +33,7 @@ Sources: Clayton Christensen et al., "Know Your Customers' Jobs to Be Done", HBR
 - Desired outcome statements (Ulwick style): "Minimize the time it takes to [X]", "Minimize the likelihood of [bad thing]".
 
 ## Segment scoring (pick the beachhead)
-Score 1-5, weight as needed:
+**List every plausible segment first** - start from the problem (who has it?) then split by industry, size, model, geography, role. Keep segments with zero published proof on the list (lower the proof score, never delete). Size each (see `13`) and label every score Sourced / Assumed / Gap (see `11`). Score 1-5, weight as needed (add *stickiness/retention*, *expansion potential* and *customer effort required* when the business is subscription or repeat-purchase):
 
 | Criterion | Weight | Seg A | Seg B | Seg C |
 |---|---|---|---|---|
@@ -49,3 +49,11 @@ Beachhead logic (Geoffrey Moore, *Crossing the Chasm*, https://en.wikipedia.org/
 
 ## Output
 ICP cards, JTBD statements with four forces, segment scorecard, beachhead + next segment, list of hypotheses and how to test them (interviews, landing-page tests, ad-audience tests, outbound reply rates).
+
+## Beachhead = segment + business use case
+Define the beachhead as a **segment plus a specific use case** ("founders preparing board decks with confidential numbers"), not a trigger, a feature or a technology. State the **disqualified** segments and why, and the **next** segment plus what unlocks it.
+
+## Customer research modes (marketingskills `customer-research`)
+1. Analyse existing assets (CRM notes, support tickets, reviews, call transcripts, surveys).
+2. Mine online signal ("digital watering holes": Reddit, forums, review sites, comments): theme -> frequency x intensity -> verbatim quote -> implication.
+3. Primary research (5-10 interviews, short survey). Persona generation with no data = hypotheses only, labelled Assumed. Anti-pattern: persona with stock photo, name and invented hobbies but no evidence.

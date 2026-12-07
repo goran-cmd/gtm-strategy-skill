@@ -43,3 +43,15 @@ Objective - audience - message/offer - assets - budget - owner - leading KPI - l
 - **Founder-led content** on LinkedIn/X works for early-stage B2B and personal-brand businesses.
 - **Communities and Reddit** influence AI answers as well as buyers directly; participate authentically (Ethan Smith on Lenny's Podcast, https://www.lennysnewsletter.com/p/the-ultimate-guide-to-aeo-ethan-smith).
 - **Agents as users**: for software, MCP servers, plugins, APIs and docs are distribution surfaces (Elena Verna).
+
+## Compare GTM models explicitly (adapted from PMM-Skills `go-to-market-strategy`)
+For each viable model (PLG, sales-led, partner-led, hybrid, marketing-led, local) score fit against: buyer behaviour, time-to-value, adoption friction, deal economics, support needs, sales capacity, partner value, and evidence quality. Recommend one, **state the rejected alternatives and why**, and for hybrids define **who owns which segment/stage and where the handoff happens** (e.g., PQL definition). Do not equate a launch date with the ongoing GTM model. Add **review triggers** (buying behaviour changes, CAC deterioration, activation barriers, partner dependency, contradicting evidence).
+
+## ORB lens: owned / rented / borrowed
+- **Owned**: email list, website, product, docs, newsletter, community (compounds, you control it)
+- **Rented**: social platforms, marketplaces, app stores, ad platforms (reach but algorithm risk)
+- **Borrowed**: partners' audiences, press, podcasts, creators, communities, integrations, listicles (credibility transfer)
+Inventory what the client already has in each bucket (audience sizes) before choosing launch channels; launches fail when borrowed/rented reach is planned with no owned base to capture it.
+
+## Portfolio logic
+Treat channels as a portfolio: assets that compound (SEO/AEO content, email list, community, reviews) vs. spikes (launches, promos). Prefer one asset with many returns (one cornerstone piece -> search, outreach, email, social, talk). Every move names its mechanism and leading indicator; unmeasurable moves are experiments with a kill criterion.

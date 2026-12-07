@@ -9,51 +9,16 @@ Client deliverables are written in the client's language (Serbian Latin by defau
 gtm-strategy-skill/
 ├── SKILL.md                 # core workflow (loaded when the skill triggers)
 ├── README.md                # this file
-├── references/              # detailed frameworks, loaded on demand
-├── templates/               # intake (SR/EN), strategy doc, positioning canvas, competitor matrix, 90-day plan, metrics dashboard (MD + CSV)
+├── CHANGELOG.md
+├── references/              # 14 detailed frameworks + sources, loaded on demand
+├── templates/               # intake (SR/EN), client context, strategy doc, positioning canvas, competitor matrix, 90-day plan, metrics dashboard (MD + CSV), experiment & retro log
+├── scripts/                 # ai_readiness_check.py (site/AI-crawler facts), validate_skill.py (self-check)
+├── evals/                   # test cases with assertions, trigger tests, dry-run report
 └── examples/
-    └── usewisp-gtm-strategy.md   # full worked example (Wisp, usewisp.io)
+    ├── usewisp-gtm-strategy.md       # full worked example (Wisp, usewisp.io)
+    └── serbian-scenarios-mini.md     # clinic + web shop, condensed, Serbian
 ```
-
-## Install from this repo
-
-Clone once. This repository's root is the skill (`SKILL.md` is at the top of the clone), so symlink that clone into each agent's skills directory. Both tools then share one copy, and `git pull` updates them together.
-
-### macOS / Linux
-```bash
-mkdir -p ~/skills ~/.claude/skills ~/.agents/skills
-git clone git@github.com:goran-cmd/gtm-strategy-skill.git ~/skills/gtm-strategy-skill
-ln -s ~/skills/gtm-strategy-skill ~/.claude/skills/gtm-strategy-skill   # Claude Code
-ln -s ~/skills/gtm-strategy-skill ~/.agents/skills/gtm-strategy-skill   # Codex
-```
-
-Update anytime:
-```bash
-git -C ~/skills/gtm-strategy-skill pull
-```
-
-Optional daily pull at 09:15 (cron, or launchd on macOS):
-```bash
-# cron
-(crontab -l 2>/dev/null; echo '15 9 * * * git -C "$HOME/skills/gtm-strategy-skill" pull --ff-only') | crontab -
-
-# launchd
-mkdir -p ~/Library/LaunchAgents && printf '%s\n' '<?xml version="1.0" encoding="UTF-8"?>' '<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">' '<plist version="1.0"><dict><key>Label</key><string>gtm-strategy-skill-pull</string><key>ProgramArguments</key><array><string>/usr/bin/git</string><string>-C</string><string>'"$HOME"'/skills/gtm-strategy-skill</string><string>pull</string><string>--ff-only</string></array><key>StartCalendarInterval</key><dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>15</integer></dict></dict></plist>' > ~/Library/LaunchAgents/gtm-strategy-skill-pull.plist && launchctl bootstrap "gui/$(id -u)" ~/Library/LaunchAgents/gtm-strategy-skill-pull.plist
-```
-
-### Windows
-From an elevated Command Prompt (`mklink /D` needs Administrator or Developer Mode):
-```bat
-mkdir "%USERPROFILE%\skills" "%USERPROFILE%\.claude\skills" "%USERPROFILE%\.agents\skills"
-git clone git@github.com:goran-cmd/gtm-strategy-skill.git "%USERPROFILE%\skills\gtm-strategy-skill"
-mklink /D "%USERPROFILE%\.claude\skills\gtm-strategy-skill" "%USERPROFILE%\skills\gtm-strategy-skill"
-mklink /D "%USERPROFILE%\.agents\skills\gtm-strategy-skill" "%USERPROFILE%\skills\gtm-strategy-skill"
-```
-
-Update anytime:
-```bat
-git -C "%USERPROFILE%\skills\gtm-strategy-skill" pull
-```
+Python 3 (standard library only) is needed only for the two optional scripts.
 
 ## Install - Claude Code
 Docs: https://code.claude.com/docs/en/skills
@@ -101,7 +66,28 @@ ln -s ~/skills/gtm-strategy-skill ~/.agents/skills/gtm-strategy-skill
 ```
 Both Claude Code and Codex follow symlinked skill folders, so you edit one copy.
 
+## Install from this repo (git clone + symlink; update with git pull)
+Repo: https://github.com/goran-cmd/gtm-strategy-skill
+```bash
+git clone https://github.com/goran-cmd/gtm-strategy-skill.git ~/skills/gtm-strategy-skill
+mkdir -p ~/.claude/skills ~/.agents/skills
+ln -s ~/skills/gtm-strategy-skill ~/.claude/skills/gtm-strategy-skill    # Claude Code
+ln -s ~/skills/gtm-strategy-skill ~/.agents/skills/gtm-strategy-skill    # Codex
+# update later (both agents see the change immediately)
+git -C ~/skills/gtm-strategy-skill pull
+```
+The folder name must stay `gtm-strategy-skill` (it must match the `name` in SKILL.md). Restart the agent if a new skill does not appear. For claude.ai build the zip from a clone: `cd ~/skills && python3 -c "import shutil;shutil.make_archive('gtm-strategy-skill','zip','.','gtm-strategy-skill')"` and upload it (remove `.git` first if upload size matters).
+
+## Verify the install
+```bash
+python3 ~/skills/gtm-strategy-skill/scripts/validate_skill.py          # structure and links
+python3 -m venv .venv && .venv/bin/pip install skills-ref && .venv/bin/agentskills validate ~/skills/gtm-strategy-skill   # official reference validator (venv avoids PEP 668 errors)
+python3 ~/skills/gtm-strategy-skill/scripts/ai_readiness_check.py https://example.com --pages 3   # try the site check
+```
+Test prompts with pass/fail assertions are in `evals/`.
+
 ## Tips
 - Connect SEO data tools (Ahrefs, DataForSEO, Search Console) and web search for best results; the skill degrades gracefully without them.
 - Modes: full engagement (default), rapid, audit, single module - see SKILL.md.
-- Update `references/sources.md` and the example when frameworks or tools change. Version is in the SKILL.md `metadata`.
+- Client work lives in `gtm/<client-slug>/` (see `references/12-engagement-workspace.md`); keep it out of public repos.
+- Update `references/sources.md`, `CHANGELOG.md` and the example when frameworks or tools change. Version is in the SKILL.md `metadata`.

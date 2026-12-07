@@ -53,3 +53,15 @@
 ## E-commerce launch specifics (new shop/category/season)
 - Merchant Center feed + Shopping campaigns; Meta catalog; email/SMS welcome flows; abandoned-cart flow (benchmark source: Baymard, https://baymard.com/lists/cart-abandonment-rate)
 - Launch offer with clear end date; influencer/creator seeding; marketplace listings if relevant
+
+## Readiness gate before any launch mechanics (adapted from marketingskills `launch`)
+Is the thing launchable? Check **Simple** (does one clearly defined job), **Lovable** (a target user would choose it, not just tolerate it), **Complete** (a whole experience for that scope, no obvious stubs). Two failure modes: *stealth mode* (polishing in private, never shipping) and *one more feature* (scope creep). If not ready, cut scope until one thing is lovable and complete, or delay the launch.
+
+## Staged launch (software/new offers)
+1. Internal (team + friends: break it, fix onboarding) -> 2. Alpha (handful of hand-picked target users, interviews) -> 3. Beta (waitlist, collect testimonials/case data) -> 4. Early access (public but limited, pricing tests) -> 5. Full launch (all owned + borrowed + rented channels at once). Map the stages to the real calendar; for shops/clinics read as soft opening -> invited customers -> public opening.
+
+## Announcement sizing for ongoing updates
+Major (new segment/product line): full campaign. Medium (new capability): email + blog/site + social + sales note. Minor: changelog + in-app. Decide before writing assets.
+
+## Post-launch review (repeat/change/stop)
+At day 14 and day 45 run a retro (template in `templates/experiment-and-retro-log.md`): goal vs actual with source, observations separated from interpretations, root causes, what to repeat / change / stop, action register with owners and dates.

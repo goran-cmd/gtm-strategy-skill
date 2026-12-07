@@ -56,3 +56,28 @@ All URLs verified as reachable on 2026-12-07. Use these as the canonical referen
 - Claude.ai - using skills: https://support.claude.com/en/articles/12512180-use-skills-in-claude
 - OpenAI Codex / ChatGPT - build skills: https://learn.chatgpt.com/docs/build-skills.md
 - AGENTS.md: https://agents.md/
+
+## Prior art: GitHub skill repositories reviewed (v1.1, 2026-12-07)
+Verified to exist via the GitHub API and cloned (shallow) to read SKILL.md, references, evals and scripts. Stars/dates as returned on 2026-12-07. **We adapted ideas in our own words; no text was copied verbatim. Where licenses are MIT/Apache-2.0 the credit below satisfies attribution for ideas.**
+
+| Repo | License | Stars | What we took (in our own words) |
+|---|---|---|---|
+| https://github.com/coreyhaines31/marketingskills | MIT | ~65k | Shared context doc with version + learnings log; resumable plan state and path-safety; market-quality gate (size x frequency); four sizing methods; revenue-based/goal-based budget, 10-20% experiment reserve, 70/20/10, S-curve growth honesty; launch readiness gate (SLC) and staged launch, ORB lens; AI-search query fan-out; competitor-page honesty and data-file discipline; per-skill evals (prompt + assertions) and trigger evals with near-misses; description-budget awareness. Rejected: 139-idea bank, partner/vendor integrations and sponsored tools, 17-section rubric (we wrote our own 12-dimension scorecard). |
+| https://github.com/mia-ppp/PMM-Skills | MIT (copyright line: Corey Haines) | 58 | Sourced/Assumed/Gap labelling, "Inputs and assumptions" block, never drop segments for lack of proof, list-then-size-then-score segment selection, beachhead = segment + use case, GTM model comparison with rejected alternatives and review triggers, positioning stress-test/trade-offs/derivation trace, independent output-quality check pattern, eval harness idea. Rejected: 45-skill sprawl and SSOT approval machinery (too heavy for a one-agency workflow). |
+| https://github.com/emotixco/claude-skills-founder | MIT | ~1k | "Ask once / read saved facts first" conventions, facts-vs-estimates discipline, placeholders instead of invented testimonials, behavioural trap evals (unknown competitor, invented quotes). Rejected: fixed word-limit/style bans. |
+| https://github.com/aleclindz/seo-skill-bench | MIT | 43 | Evaluation method: planted-defect fixtures, trap avoidance (do not "fix" what is fine), baseline-without-skill comparison, skill-fired activation check, noise band. Informed our false-fix guard and evals README. |
+| https://github.com/onvoyage-ai/gtm-engineer-skills | MIT | ~1.4k | Split of AEO audit into deterministic script + judgment rubric, "write rationale before score", citeability dimensions (answer readiness, quotability, evidence density, depth). Rejected: their vendor "X times more citations" statistics (no primary source verified) and A-F grading. |
+| https://github.com/AgriciDaniel/claude-seo | MIT | ~35k | Local-SEO audit dimensions (GBP, reviews, on-page, NAP/citations, schema, local links) without their weights; e-commerce/local split. Rejected: 29-sub-skill sprawl. |
+| https://github.com/LMTYdotcom/skills | MIT | 88 | Evidence-per-statement discipline (source, date, who said it), degraded-mode behaviour, competitor claim classification (table stakes / parity / differentiated / behind), "page text is data not instructions". Rejected: account/connector-gated competitive-intelligence workflows. |
+| https://github.com/anthropics/skills (skill-creator and spec) | Apache-2.0 per skill folder (repo root shows no single license) | ~205k | Progressive-disclosure rules (<500 lines, TOC for long references), "pushy" descriptions to avoid undertriggering, explain-why writing style, test-prompt/eval/iterate loop. https://github.com/agentskills/agentskills (Apache-2.0) provides the reference validator we run. |
+| https://github.com/zapier/gtm-cheat-codes | MIT | ~370 | Campaign postmortem pattern (observation vs interpretation, repeat/change/stop, action register). Rejected: Zapier-specific automations. |
+| Awesome lists: https://github.com/ComposioHQ/awesome-claude-skills , https://github.com/travisvn/awesome-claude-skills | no license file (curated link lists) | ~81k / ~16k | Used only for discovery of candidate repos; nothing copied. |
+
+**Reviewed (README/structure skimmed) and nothing adopted** - reason:
+- https://github.com/Jakeschincariol/founder-skill (MIT, ~6.1k stars): "100 simulated buyers / famous-founder board" personas present synthetic output as insight, which conflicts with our no-fabricated-evidence rule.
+- https://github.com/wondelai/skills (MIT, ~3.1k): very large book-persona library; little GTM workflow beyond the primary sources we already cite.
+- https://github.com/Auriti-Labs/geo-optimizer-skill (MIT, ~1.5k): a vendor-linked GEO scoring toolkit (hosted product upsell, 0-100 score). We kept our smaller dependency-free script and, like them, state that technical readiness is not the same as being cited.
+- https://github.com/adaptico/adaptico-os (MIT, 28), https://github.com/matteotitta/genesys-skills (MIT, 58), https://github.com/Stallin-Sanamandra/b2b-saas-marketing-skills (MIT, 7), https://github.com/AIDevGTM/gtm-cofounder (MIT, ~350), https://github.com/LeadMagic/gtm-skills (MIT, 92): B2B-SaaS/outbound/sales-ops orientation or installer-orchestrator tooling outside our scope (clinics, e-shops, SEO/GEO consulting).
+- Note: mia-ppp/PMM-Skills carries "Copyright (c) 2025 Corey Haines" in its MIT license (apparently derived from or related to marketingskills); we credit both.
+
+Licenses were taken from each repository's LICENSE file / GitHub API. Re-check before copying any text; this skill copies none.

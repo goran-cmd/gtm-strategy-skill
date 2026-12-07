@@ -3,6 +3,9 @@
 
 **Prepared by:** Sygnific | **Date:** [YYYY-MM-DD] | **Version:** [1.0] | **Status:** [Draft / Approved]
 
+## 0. Inputs and assumptions
+<!-- Table: item - what was used / missing / assumed - Sourced / Assumed / Gap (references/11). Keep to one line per item. -->
+
 ## 1. Executive summary
 - **Goal:** [metric + target + date]
 - **Beachhead customer:** [one segment, concrete]
@@ -16,6 +19,9 @@
 - **Decisions needed from you:** [list]
 
 ## 2. Situation & market insights
+- **Product-line inventory** (every product/offer, audience, motion)
+- Market-quality gate (problem size x frequency) and sizing range (>=2 methods, arithmetic shown)
+- GTM health scorecard (Audit mode)
 - Business snapshot and current numbers (source)
 - Market & demand (keyword demand, trends - tool + date)
 - True alternatives & competitor summary (full matrix in appendix)
@@ -58,6 +64,7 @@
 - Experiment log
 
 ## 9. Risks, assumptions & open questions
+<!-- Include the stress-test results and the 3 riskiest assumptions with the cheapest test for each. Self-score the quality rubric (references/11 section 7); disclose any dimension below 4. -->
 | Assumption / risk | Impact | How we test / mitigate | Owner | By when |
 |---|---|---|---|---|
 
