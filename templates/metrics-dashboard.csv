@@ -1,0 +1,12 @@
+stage,metric,definition,source,owner,baseline,baseline_date,target_30d,target_60d,target_90d,frequency,current,status
+Awareness,Non-branded organic clicks,GSC clicks excluding brand terms,Google Search Console,,,,,,,weekly,,
+Awareness,Share of AI voice,% of prompt runs mentioning brand,Prompt panel,,,,,,,monthly,,
+Acquisition,Sessions by channel,GA4 default channel group + AI assistants group,GA4,,,,,,,weekly,,
+Acquisition,AI-assistant referral sessions,Sessions from chatgpt.com/perplexity.ai/gemini.google.com/claude.ai/copilot,GA4,,,,,,,weekly,,
+Conversion,Conversions,Leads/bookings/signups/orders (define),GA4/CRM,,,,,,,weekly,,
+Conversion,Conversion rate,Conversions / sessions,GA4,,,,,,,weekly,,
+Activation,Activation rate,% of signups reaching aha event within N days,Product analytics,,,,,,,weekly,,
+Revenue,Revenue / MRR / contribution margin,Define per client,Backend/billing,,,,,,,weekly,,
+Efficiency,CAC / cost per booking / MER,Spend / new customers,Ads + backend,,,,,,,weekly,,
+Retention,Retention / repeat rate / churn,Define per client,Backend/product,,,,,,,monthly,,
+Referral,Reviews gained / referral share,Define per client,GBP/CRM,,,,,,,monthly,,
