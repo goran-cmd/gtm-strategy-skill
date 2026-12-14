@@ -4,8 +4,8 @@ description: Builds client-ready go-to-market (GTM) strategies end to end - disc
 license: Proprietary. Built for Sygnific (sygnific.rs).
 metadata:
   author: Sygnific / Goran Tomic
-  version: "1.1.0"
-  updated: "2026-12-07"
+  version: "1.2.0"
+  updated: "2026-12-14"
 ---
 
 # GTM Strategy Skill
@@ -77,7 +77,7 @@ Goal: understand the business, the goal and the constraints before researching.
 
 1. Send or walk through `templates/client-intake-questionnaire.sr.md` (Serbian) or `templates/client-intake-questionnaire.en.md`.
 2. Read everything public first: website, pricing page, docs, blog, social profiles, reviews (Google, Trustpilot, G2, app stores), job posts, founder posts. Note dates.
-3. If you can interview the client or their customers, use Mom Test-style questions (past behaviour, not opinions). Question bank: `references/01-discovery-intake.md`.
+3. If the client can share recordings they are allowed to use (sales, support, onboarding — never clinical consultations), mine those before booking new interviews. Then interview with Mom Test-style questions (past behaviour, not opinions). Question bank and the call pass: `references/01-discovery-intake.md`.
 4. **Product-line inventory (mandatory):** crawl sitemap, nav, footer, pricing, docs/subdomains, app stores, GitHub org, LinkedIn; list every product/offer, its audience and its motion before forming hypotheses. Re-verify any earlier claim about the client against the live source.
 5. Identify: goal type (launch / growth / reposition / new market), north-star business outcome (revenue, leads, bookings), budget band, team (who executes), hard constraints (regulation, capacity, seasonality).
 
@@ -118,7 +118,7 @@ Details, scoring sheet, persona vs ICP: `references/03-icp-jtbd.md`.
 
 Goal: make the value obvious to the beachhead.
 
-1. Run April Dunford's process (`references/04-positioning-messaging.md`): best customers -> true alternatives -> unique attributes -> value (proven) -> who cares most -> market category frame -> relevant trend (optional).
+1. Run April Dunford's process (`references/04-positioning-messaging.md`): best customers -> true alternatives -> unique attributes -> value (proven) -> who cares most -> market category frame -> relevant trend (optional). For each product line, name who sees the product and who chooses it (the user, someone else, an agent, or nobody, because it sits inside another product).
 2. Fill `templates/positioning-canvas.md`.
 3. Build the **messaging house**: one-line value proposition, 3 pillars (each = differentiated capability + customer value + proof), objection handling, words to use/avoid. Write it in the client's language and the customer's words (from reviews/interviews).
 4. Draft homepage hero (headline, subhead, CTA) and a 30-second pitch. Test with 5+ target customers or with ad/landing tests before scaling.
@@ -146,14 +146,15 @@ Details: `references/05-pricing-packaging.md`.
 Goal: find the 1-3 channels that can reach the beachhead profitably now.
 
 1. Pick the **motion** by comparing models explicitly (PLG / sales-led / marketing-led / partner-led / local / hybrid) on buyer behaviour, time-to-value, ACV, capacity; state rejected alternatives and, for hybrids, who owns which segment and the handoff (`references/06-channel-strategy.md`). Inventory owned / rented / borrowed assets first.
-2. Run **Bullseye** (Traction): brainstorm across all 19 channels, rank into outer/middle/inner ring, pick 3 for cheap tests with success criteria (CAC, volume, fit).
+2. Run **Bullseye** (Traction): brainstorm across all 19 channels, rank into outer/middle/inner ring, pick 3 for cheap tests with success criteria (CAC, volume, fit). A creator or influencer test has to pass the fit test in `references/06` and have a reliable "how did you hear about us?" question before any spend.
 3. Always evaluate **search as a system**: classic SEO + **AEO/GEO** (being cited and recommended by ChatGPT, Perplexity, Gemini, Google AI Overviews/AI Mode, Claude). Use `references/07-seo-geo-aeo.md`:
    - map money questions (category, problem, "best X for Y", "X vs Y", "X alternative", "is X safe", local "best clinic for X in Belgrade");
    - check current AI answers and cited sources;
    - plan on-site (answer-first pages, comparison pages, help center, structured data, crawlability for AI bots) and off-site (listicles, reviews, Reddit/communities, YouTube, PR, directories);
-   - plan **query fan-out** clusters (5-10 related sub-questions per core question), not single keywords;
-   - run `scripts/ai_readiness_check.py <url>` for deterministic facts (crawler rules, sitemap, schema, canonical, server-rendered text), then judge 3-5 key pages on the 0-5 rubric in `07`;
-   - measure share of AI voice + AI referral traffic, not only rankings.
+   - plan **query fan-out** as sections on a few strong pages (5-10 related sub-questions). A new URL per wording variant is scaled-content risk on Google;
+   - record retrieved / cited / mentioned / recommended (or recommended against) separately. A citation is not a shortlist place;
+   - run `scripts/ai_readiness_check.py <url>` for deterministic facts, then judge 3-5 key pages on the 0-5 rubric in `07`. Read crawler rules by purpose (discovery, user-triggered fetch, training). A missing llms.txt is not a Google defect;
+   - measure with a stable prompt panel plus, when the client has access, the Search Console Generative AI report and the linked GA4 report. One screenshot is not a metric.
 4. Fit channels to the archetype (see table above and `references/10-vertical-playbooks.md`).
 5. For each chosen channel: objective, audience, offer/message, assets needed, budget, owner, leading KPI, kill/scale rule.
 
@@ -211,7 +212,7 @@ Quality bar before handing over: self-score the 8-dimension rubric in `reference
 - [ ] Positioning names the true alternative and a differentiator competitors cannot easily claim
 - [ ] Every number has a source + date or is labelled hypothesis/estimate
 - [ ] 1-3 primary channels, each with KPI and kill/scale rule
-- [ ] AI-search (GEO/AEO) is assessed, not just mentioned
+- [ ] AI-search is assessed for Google (Search Console, when available) and for other assistants; a citation is not treated as a recommendation
 - [ ] 90-day plan has owners and dates
 - [ ] Compliance flags added where relevant
 - [ ] *Inputs and assumptions* table at the top; every claim labelled Sourced / Assumed / Gap
@@ -219,7 +220,7 @@ Quality bar before handing over: self-score the 8-dimension rubric in `reference
 - [ ] Written in the client's language; jargon explained once
 - [ ] Executive summary readable in 2 minutes
 
-Worked examples: `examples/usewisp-gtm-strategy.md` (full, Wisp - private AI; v1.1 revision) and `examples/serbian-scenarios-mini.md` (clinic and web shop, condensed, Serbian).
+Worked examples: `examples/usewisp-gtm-strategy.md` (full, Wisp - private AI; v1.2 sanity check) and `examples/serbian-scenarios-mini.md` (clinic and web shop, condensed, Serbian).
 
 ## Modes
 
@@ -234,7 +235,7 @@ Use whatever is available; never block on a missing tool, just note the gap.
 - Web search/fetch for public pages (always record URL + date).
 - SEO data: Ahrefs, DataForSEO, Semrush, Google Search Console, Google Keyword Planner.
 - Analytics: GA4, PostHog, ad platforms, shop/CRM exports.
-- AI visibility: manual prompt panels across assistants, or AEO tracking tools if the client has them.
+- AI visibility: Search Console Generative AI performance (AI Overviews and AI Mode: clicks, impressions, CTR) and Insights query groups when the client has access; GA4's Generative AI report if Search Console is linked. Manual prompt panels for ChatGPT, Perplexity, Claude and the Gemini app — those assistants are outside the Search Console report.
 - Scripts: `scripts/ai_readiness_check.py` (stdlib Python 3, deterministic site/AI-crawler facts), `scripts/validate_skill.py` (self-check of this skill).
 - Docs: write Markdown; convert to DOCX/PDF/Google Docs if requested.
 

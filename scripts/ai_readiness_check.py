@@ -7,7 +7,7 @@ Stdlib only. Usage:
 What it checks (facts only - no scores for content quality; judge that yourself with
 references/07-seo-geo-aeo.md rubric):
   - robots.txt reachable; per-crawler allow/deny for common AI and search bots
-  - sitemap.xml reachable and URL count; llms.txt present (experimental, optional)
+  - sitemap.xml reachable and URL count; llms.txt present (optional; Google Search ignores it)
   - per page (home + up to N-1 sitemap/internal pages): HTTP status, <title>, meta description,
     canonical, <html lang>, h1 count, JSON-LD @type list, word count of visible text,
     whether the text is present without JavaScript (server-rendered signal)

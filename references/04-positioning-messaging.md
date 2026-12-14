@@ -29,6 +29,17 @@ Positioning defines how a product is the best in the world at delivering some va
 - **Big fish, small pond**: subsegment an existing category ("X for Y", e.g., "private AI for law firms")
 - **Create a new category** (expensive, slow; only when the existing frames truly misrepresent the product and you have resources)
 
+## Who sees the product, and who chooses it
+Before locking the category, label each product line. A portfolio often needs more than one label. Source: Emily Kramer, "How to build a brand when your product is invisible", MKT1, 2026-12-09 (https://newsletter.mkt1.co/p/invisible-products-part-1). The labels below are our summary of that argument, not her case studies.
+
+1. **Inside another product.** The end user never logs in (an SDK, a feed, an embedded assistant). The partner can swap you. Give the end user or the partner's buyer a reason to ask for you by name, and give the partner a reason to keep you that is not only price.
+2. **Someone else chooses.** A clinician, a parent, procurement, IT, or an agent picks. Speak to the chooser and to the person who lives with the choice. Clinics: the referrer and the patient are often different.
+3. **Unknown category.** The buyer does not yet know this problem can be solved. Teach the problem before the product. Leading with "best in a category nobody has heard of" does not land.
+4. **Commodity.** The buyer will take whichever option is cheap and fast. Preference has to be a proof, a constraint, a taste or a switching cost.
+5. **An agent uses or buys it.** The human may never open the interface. Publish facts an agent can read (price, limits, docs) and still build human preference so a cheaper tool is not swapped in silently.
+
+If the user sees it and chooses it, write that down too. Do not invent an invisibility problem. Put the label on the positioning canvas.
+
 ## Messaging house
 - **Roof**: one-line value proposition (customer outcome + differentiator + category)
 - **Pillars (3)**: each = unique attribute -> customer value -> proof point (data, demo, testimonial, certification, audit)
@@ -60,7 +71,7 @@ Positioning defines how a product is the best in the world at delivering some va
 2. **Proof test**: is every differentiator backed by something a skeptical buyer can verify (demo, audit, data, customer, open code)? Unproven = Assumed; plan how to prove it.
 3. **Trade-off statement**: write what the client chooses NOT to be/serve ("we are not the cheapest, not for teams needing GPT-only models"). Positioning without a trade-off is a wish list.
 4. **Customer-words test**: show the one-liner to 5 target customers; ask them to restate it and name the alternative they compare it to.
-5. **Consistency check**: homepage, About, LinkedIn, app store, directories, pitch deck, sales emails say the same thing; list contradictions.
+5. **Consistency check**: homepage, docs, pricing, site chat, About, LinkedIn, app store, directories, pitch deck and sales emails state the same prices, model names, limits and one-liner. List contradictions. Change a visible "updated" date only after a substantive edit (Google's people-first content guidance: https://developers.google.com/search/docs/fundamentals/creating-helpful-content).
 6. **Derivation trace**: for every claim in the messaging house, point back to the evidence row it came from.
 
 Common failure modes: category too broad, listing features instead of value, "AI-powered" sameness, differentiator the market does not care about, proof claims running ahead of public evidence (technical audiences punish this), trend used as a substitute for a differentiator.

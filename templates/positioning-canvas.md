@@ -10,6 +10,7 @@
 | Proof for each value | | |
 | Who cares most (target characteristics) | | |
 | Market category (frame of reference) | | |
+| Who sees it / who chooses (per product line) | | inside another product; someone else or an agent chooses; unknown category; commodity; the user sees and chooses |
 | Relevant trend (optional, why now) | | |
 
 **Positioning statement:** For [target] who [job/pain], [Brand] is a [category] that [key value]. Unlike [true alternative], we [unique attribute + proof].

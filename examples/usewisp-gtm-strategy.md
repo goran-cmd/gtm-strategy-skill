@@ -1,8 +1,10 @@
 # Wisp (usewisp.io) - Go-to-Market Strategy (worked example)
 
-> **How this example was produced:** by following `SKILL.md` phases 1-8 using desk research only (no client interview yet), on 2026-12-07. Delivered in **English** because Wisp sells globally in English (site also has a German landing page); for a Serbian-language deliverable, translate per the language rule. Everything not sourced is labelled **Hypothesis**. Ahrefs figures are **estimates** pulled 2026-12-07 (US database unless noted; CPC converted from cents to USD).
+> **How this example was produced:** by following `SKILL.md` phases 1-8 using desk research only (no client interview yet), on 2026-12-07, then sanity-checked against skill v1.2 on 2026-12-14. Delivered in **English** because Wisp sells globally in English (site also has a German landing page); for a Serbian-language deliverable, translate per the language rule. Everything not sourced is labelled **Hypothesis**. Ahrefs figures are **estimates** pulled 2026-12-07 (US database unless noted; CPC converted from cents to USD).
 
-**Prepared by:** Sygnific | **Date:** 2026-12-07 | **Version:** 1.1 (desk-research draft, revised with skill v1.1) | **Mode:** Full engagement, pre-interview
+**Prepared by:** Sygnific | **Date:** 2026-12-14 | **Version:** 1.2 (desk-research draft; v1.1 body, v1.2 check) | **Mode:** Full engagement, pre-interview
+
+> **v1.2 sanity check (2026-12-14), desk research only.** The v1.1 beachhead (technical operators, confidential-work use case) and hybrid motion (PLG Desktop, sales-assisted Teams, sales/developer-led Embed) still hold. New checks, applied to the live site: (1) **Who sees it / who chooses.** Desktop: the user sees and chooses; "verifiably private agent" is still an unfamiliar category for many buyers, and "AI notetaker" / "AI chat" are commodity frames the canvas already refuses. Teams: someone else chooses (security/IT; the booking page says bring your security lead). Embed: inside another product — title and H1 on this date are "Private AI expert inside your product", so the host can swap the SDK unless the host's buyer or the host's end users ask for Wisp. Full canvases for Teams and Embed still wait on interviews. (2) **Creators.** A paid creator roster fails the fit test for the lawyer beachhead (real client work cannot be shown). YouTube stays a founder demo on synthetic files, inside the existing inner-ring content test, not a new primary channel. (3) **Search measurement.** No Search Console access, so generative-AI clicks stay a Gap. `scripts/ai_readiness_check.py https://usewisp.io --pages 4` on 2026-12-14 matched 2026-12-07: robots allow all listed crawlers except `/keystatic` and `/api/`; sitemap has 22 URLs with `lastmod`; no llms.txt (not a Google defect); the four pages are server-rendered with one H1 and a meta description; no JSON-LD; homepage has no canonical. Homepage title tag is "Wisp — AI that keeps your secrets" while the H1 remains "AI for things you can't afford to leak" — pick one canonical line before the next PR pass. (4) **No call recordings** were available to mine.
 
 > **What changed vs v1.0 of this example (dry-run of skill v1.1):** (1) the new mandatory *product-line inventory* step found that v1.0 had missed two of Wisp's three commercial lines - **Wisp for Teams** (sales-led, `/booking`) and **Wisp Embed** (SDK for platforms, `/embed`, docs, AGPL-3.0 repo) - and had wrongly stated there was "no team plan" and "no sales motion"; the motion is now **hybrid**. (2) New *Inputs and assumptions* table and Sourced/Assumed/Gap labels. (3) New market-quality gate and search-led sizing, which shows category search alone cannot carry a $20-50/month product in 90 days. (4) New deterministic readiness check (`scripts/ai_readiness_check.py`) results. (5) Positioning stress-test and trade-offs. (6) 12-dimension health scorecard.
 
@@ -11,7 +13,8 @@
 |---|---|---|
 | usewisp.io, /private-ai, /transcripts, /runtime, /booking, /embed, docs.usewisp.io, docs.embed.usewisp.io (2026-12-07) | Used: product lines, claims, pricing, FAQ | Sourced |
 | Ahrefs (US DB, 2026-12-07) | Used: keyword volumes/KD/CPC, traffic estimates | Sourced (estimates), Medium |
-| scripts/ai_readiness_check.py run 2026-12-07 | Used: crawler rules, sitemap, schema, canonical facts | Sourced, High |
+| scripts/ai_readiness_check.py run 2026-12-07 and re-run 2026-12-14 | Used: crawler rules, sitemap, schema, canonical facts. Same flags both days | Sourced, High |
+| Search Console Generative AI report | Not available in this desk run | Gap |
 | LinkedIn company/CEO posts | Used: team size, launch dates | Sourced, Medium |
 | Wisp user counts, conversion, retention, CAC, revenue | Missing. All funnel rates in sizing are placeholders | Gap |
 | Activation event definition | Missing. "First verified chat on a file" is proposed | Assumed |
@@ -95,11 +98,11 @@
 - **Paid search active**: 36 paid keywords, ~871 est. paid visits/month across 10 landing pages. Top paid page `/transcripts` (21 keywords, top keyword "granola ai", ~734 visits), then `/private-ai` (top "private ai", ~88) and `/de/private-ai` (top "ki datenschutz", ~46) - i.e., Wisp is testing a notetaker wedge and a DACH angle.
 - Benchmarks (organic visits/month est.): privatemode.ai ~1,859; confer.to ~646; maple.ai ~129 (likely understated - possible recent domain change; verify).
 
-**Deterministic readiness check** (`scripts/ai_readiness_check.py usewisp.io --pages 4`, 2026-12-07, Sourced/High): robots.txt allows all crawlers (including AI bots) except `/keystatic` and `/api/`; sitemap.xml has 22 URLs with `lastmod`; **no llms.txt** (optional/experimental); the 4 pages checked (/, /embed, /blog, /runtime) are server-rendered with one H1 and a meta description each; **none has JSON-LD structured data**; the homepage has **no canonical tag**. Flags to review, not automatic defects: add Organization + SoftwareApplication schema and a canonical on the homepage.
+**Deterministic readiness check** (`scripts/ai_readiness_check.py https://usewisp.io --pages 4`, 2026-12-07, re-run 2026-12-14, Sourced/High, same result): robots.txt allows every listed crawler under `User-agent: *` except `/keystatic` and `/api/` (discovery, user-triggered fetch and training tokens are not separated yet — decide that on purpose); sitemap.xml has 22 URLs with `lastmod`; **no llms.txt**, which is not a Google defect; the 4 pages checked (/, /embed, /blog, /runtime) are server-rendered with one H1 and a meta description each; **none has JSON-LD**; the homepage has **no canonical tag**. Flags to review: a canonical on the homepage, and Organization + SoftwareApplication schema if it matches visible content (rich results, not a requirement for AI Overviews).
 
 ### 2.5 AI-answer & third-party landscape
 - Wisp was **not mentioned** (text search of the page, 2026-12-07) in: Maple's "Best Private AI Chatbot and Assistant Apps in 2026" (https://maple.ai/blog/best-private-ai-chat-apps), isitprivate.ai's 25-setup landscape (https://isitprivate.ai/), locul.ai's private AI chat guide (https://locul.ai/guides/private-ai-chat), and zoan.space's 21-provider confidential-AI scorecard (https://zoan.space/llm-verification/confidential-ai.html).
-- These pages are exactly the kind of sources AI assistants cite for "best private AI" questions. **Next step:** run the 30-prompt panel (Section 6.3) across ChatGPT, Perplexity, Gemini, Google AI Mode and Claude to baseline share of AI voice.
+- These pages are the kind of sources assistants cite for "best private AI" questions. Absence here is a recommendation gap, which is separate from whether Wisp's own pages get cited. **Next step:** run the stable 30-prompt panel (Section 6.3) and log cited vs recommended. Do not publish a self-ranked "best private AI" list as the fix.
 
 ### 2.6 Key insights
 1. **Category demand is real and uncontested in SEO** - "private ai" (5.7K, KD 6), "is chatgpt safe" (5.2K, KD 12), "chatgpt alternative" (23K, KD 11) have low difficulty, and Wisp has essentially no organic presence -> **SEO/AEO is the highest-leverage, compounding channel** -> launch a comparison/answer-page program in month 1.
@@ -169,12 +172,13 @@
 | Who cares most | Technical operators with confidential data (beachhead), then professional firms | Section 3 |
 | Category | **Private AI agent** (sub-frame of "AI assistant/agent"; avoids crowding into "private chat") | Insight 3 |
 | Trend | Agents gaining account access + repeated AI data exposures/court orders -> privacy must be verifiable, not promised | Wisp blog sources; Elena Verna on agents as users |
+| Who sees it / who chooses | Desktop: the user. Teams: security/IT chooses for employees. Embed: inside the host product (H1, 2026-12-14). Notetaker: user chooses, inside a commodity category | Live pages; v1.2 check |
 
 **Positioning statement:** For founders and engineers who want to use AI on confidential work, Wisp is a private AI agent that works on your files, calls and accounts while keeping everything encrypted on your machine and processing prompts only inside verified sealed hardware. Unlike ChatGPT or Claude, nobody - not even Wisp - can read, store or train on your data; unlike private chat apps, Wisp actually does the work.
 
 **Canonical one-liner (site, LinkedIn, directories, press, AI answers):** *Wisp is a verifiably private AI agent for confidential work - nobody, including Wisp, can read, store or train on your data.*
 
-**Trade-offs (what Wisp chooses not to be):** not GPT/Claude-quality-guaranteed (open-weight models only), not mobile-first, not HIPAA/BAA-ready today, not the cheapest private chat. **Stress-test (v1.1):** *Copy test* - Maple and Confer can both claim "nobody can read your chats", so the agent + local-first + notetaker + runtime combination must carry the differentiation (pass, if the agent frame is used). *Proof test* - differentiators are verifiable via the attestation view; "open-source binaries" is **not yet fully backed** by the docs ("we'll open-source it soon") -> fix before PR. *Consistency* - homepage copy names "GLM 5.2" in one section and "GLM 5.3" in the model list (Sourced, fetched 2026-12-07).
+**Trade-offs (what Wisp chooses not to be):** not GPT/Claude-quality-guaranteed (open-weight models only), not mobile-first, not HIPAA/BAA-ready today, not the cheapest private chat. **Stress-test (v1.1, consistency re-checked 2026-12-14):** *Copy test* - Maple and Confer can both claim "nobody can read your chats", so the agent + local-first + notetaker + runtime combination must carry the differentiation (pass, if the agent frame is used). *Proof test* - differentiators are verifiable via the attestation view; "open-source binaries" is **not yet fully backed** by the docs ("we'll open-source it soon") -> fix before PR. *Consistency* - homepage copy names "GLM 5.2" in one section and "GLM 5.3" in the model list (Sourced, fetched 2026-12-07; not re-fetched line by line on 2026-12-14). Title tag and H1 differ (see the v1.2 check). Embed's one-liner has to be written for the host's buyer, not reused from Desktop.
 
 ### 4.2 Messaging house
 - **Value proposition:** "AI for things you can't afford to leak" (keep - it's strong and specific).
@@ -232,7 +236,7 @@
 | Content marketing | Founder-led X/LinkedIn; technical deep-dives on TEE limits | **Inner** |
 | SEM | Category + alternative terms; review competitor-brand bidding | Middle (keep testing) |
 | Targeting blogs / newsletters | Privacy, AI-agent and founder newsletters (sponsorships) | Middle |
-| Affiliate | Creator/affiliate program for AI-tool YouTubers | Middle |
+| Affiliate | Creator/affiliate program for AI-tool YouTubers. v1.2 fit test: fails as a primary channel for the lawyer beachhead (cannot show real client work). Synthetic founder demo only, after "how did you hear about us?" is in signup | Middle |
 | Social & display ads | Retargeting only | Outer |
 | Email | Onboarding + lifecycle (activation, upgrade, win-back) | Supporting (not acquisition) |
 | Viral | Shareable "verification receipt"; referral credits | Middle |
@@ -240,14 +244,14 @@
 | Offline ads, trade shows, offline events | Not now | Outer |
 
 **Inner-ring tests (weeks 2-8):**
-1. **SEO + AEO program** - success: 15+ pages indexed, Wisp mentioned in ≥3 cited listicles/scorecards, measurable non-branded clicks and AI referrals by day 90 (baselines first).
+1. **SEO + AEO program** - success: a few strong pages indexed (not a URL per query variant), Wisp **recommended** (not only cited) on ≥2 assistants in the private-AI cluster, measurable non-branded clicks and assistant referrals by day 90 (baselines first, including Search Console generative AI once access exists).
 2. **Agent ecosystems & dev communities** - success: Hermes/OpenClaw-driven signups tracked via UTM/ref codes; a Show HN for Wisp Runtime; target cost per activated user below paid search (measure both).
 3. **Founder-led content + verifiable-privacy PR** - success: share of signups citing founder/X/LinkedIn/press in "how did you hear"; inclusion in at least 2 third-party privacy reviews.
 
 ### 6.3 SEO / GEO / AEO plan
 **Question set (30 prompts, run monthly, 3 runs each, ChatGPT / Perplexity / Gemini / Google AI Mode / Claude):** examples - "What is the most private AI assistant?", "Private alternative to ChatGPT for confidential documents", "Is ChatGPT safe for client contracts?", "Is Claude safe for company code?", "Maple AI vs Confer vs Wisp", "AI notetaker without a bot that keeps audio on my device", "How do I use AI agents without leaking API keys?", "Private AI for lawyers", "What is a TEE in AI and which apps use it?", "Best Granola alternative for confidential calls", plus German variants ("KI Datenschutz Alternative zu ChatGPT").
 
-**Query fan-out clusters (plan topics, not keywords):** for "most private AI assistant" cover definition (what is a TEE / attestation), alternatives (Maple, Confer, local models), price, safety/risk ("is ChatGPT/Claude safe for client contracts"), how-to (verify a receipt, connect Gmail privately), regulated-profession variants (lawyers, accountants), and objections (open-model quality, startup trust). One owning page or section per cluster member.
+**Query fan-out clusters (sections on strong pages, not a URL per variant):** for "most private AI assistant" cover definition (what is a TEE / attestation), alternatives (Maple, Confer, local models), price, safety/risk ("is ChatGPT/Claude safe for client contracts"), how-to (verify a receipt, connect Gmail privately), regulated-profession variants (lawyers, accountants), and objections (open-model quality, startup trust). Put each sub-question in a section of a page that states a fact only Wisp can state. A thin "private AI for [profession]" template does not ship. Keep this prompt list stable and log cited vs recommended separately. Comparison pages name the alternative's real strength, then the job where Wisp is the better fit, so the page is not only a list of better-known names.
 
 **On-site pages (priority order):**
 1. `/pricing` (concrete allowances, FAQ)
@@ -257,11 +261,11 @@
 5. Notetaker: "private AI notetaker", "Granola alternative for confidential calls", "AI notetaker without bot"
 6. Agents: "How to secure Hermes/OpenClaw agents", "keep MCP keys out of your agent's .env"
 7. Glossary/explainers: TEE, attestation, TEE vs FHE (already in docs - surface on main domain), "what is private AI"
-8. Technical SEO: ensure blog/docs are server-rendered and indexable; Organization + SoftwareApplication structured data; consistent canonical one-liner; decide AI-crawler access in robots.txt (allow search/answer bots); optional llms.txt.
+8. Technical SEO: blog/docs are already server-rendered (re-checked 2026-12-14). Add Organization + SoftwareApplication structured data where it matches visible content (rich results, not an AI-Overview requirement). One canonical one-liner across title, H1, docs and profiles. Crawler access is already open under `User-agent: *` except `/keystatic` and `/api/`; decide training tokens (`GPTBot`, `ClaudeBot`, `Google-Extended`) separately from search-discovery bots before changing that. Do not add llms.txt for Google.
 
 **Off-site:** request inclusion/review on isitprivate.ai, zoan.space scorecard, locul.ai, privacy-tool directories and "best private AI" listicles; publish attestation verification guide for reviewers; YouTube demo ("verify Wisp's receipt in 60 seconds"); authentic founder participation on Reddit/HN; G2/Product Hunt/AlternativeTo profiles.
 
-**Measurement:** share of AI voice per prompt cluster, AI referral sessions (GA4 channel group - note Wisp's privacy stance: prefer privacy-friendly, cookieless analytics on the marketing site and state it publicly), non-branded clicks (GSC), citations gained.
+**Measurement:** stable prompt panel with cited / mentioned / recommended and the run count; AI referral sessions from non-Google assistants (GA4 channel group — Wisp's privacy stance: prefer privacy-friendly, cookieless analytics on the marketing site and state it publicly); once Search Console access exists, Generative AI clicks, impressions and CTR, read with the Web report (do not subtract AI from Web on country or device rows). Non-branded clicks. Search Console figures are a **Gap** in this draft.
 
 ### 6.4 Paid search (keep, restructure)
 - Audit current campaigns: conversion rate and cost per activated user by landing page (`/transcripts`, `/private-ai`, `/de/private-ai`).
@@ -315,7 +319,8 @@ Launch moment: **"Wisp Runtime + verifiable builds" launch week** in late Januar
 
 | Stage | Metric | Source | Baseline | Day-90 target |
 |---|---|---|---|---|
-| Awareness | Share of AI voice (30 prompts x 5 assistants) | Prompt panel | Week 1 run | Provisional - set after baseline; aim: mentioned in "best private AI" cluster on ≥2 assistants |
+| Awareness | Share of AI voice: cited / mentioned / recommended (stable 30 prompts x 5 assistants, several runs) | Prompt panel | Week 1 run | Provisional - set after baseline; aim: recommended, not only cited, in the "private AI" cluster on ≥2 assistants |
+| Awareness | Google generative AI clicks, impressions, CTR | Search Console | No access (Gap) | Set after access; do not add on top of Web clicks |
 | Awareness | Non-branded organic clicks | GSC | Week 1 | Set after 30 days |
 | Acquisition | Signups by source (incl. AI referrals, communities, ref codes) | Analytics + survey | Week 1-2 | Set after 30 days |
 | Activation | % signups with first verified chat on a file or first call summary within 7 days | Product events | Week 2 | Set after 30 days |
@@ -336,7 +341,7 @@ Launch moment: **"Wisp Runtime + verifiable builds" launch week** in late Januar
 | 2 | Customer knowledge | Use cases listed; no research or customer language visible (Gap) | 2 |
 | 3 | Offer & pricing | Desktop public and clear; Teams/Embed hidden; allowances relative | 3 |
 | 4 | Website conversion path | Clear CTAs (download / book a demo); strong proof visuals | 4 |
-| 5 | Search & AI visibility | ~39 est. organic visits, absent from third-party scorecards, no schema | 1 |
+| 5 | Search & AI visibility | ~39 est. organic visits (Ahrefs, 2026-12-07), absent from third-party scorecards, no schema. Search Console generative AI report not accessible (Gap). Readiness flags unchanged on 2026-12-14 | 1 |
 | 6 | Proof & reputation | Attestation is real proof; testimonials intentionally blank; no public reviews found | 2 |
 | 7 | Channel fit | Paid search leaning on competitor brand; ecosystem posts started | 2 |
 | 8 | Lifecycle & retention | Not observable (Gap) | 1 |
@@ -364,4 +369,5 @@ Total 29/60 (scored from public materials; shape: strong narrative and product, 
 - LinkedIn: https://linkedin.com/company/usewisp ; CEO posts linked in 2.1 (accessed 2026-12-07)
 - Competitor/landscape: https://maple.ai/blog/best-private-ai-chat-apps ; https://isitprivate.ai/ ; https://locul.ai/guides/private-ai-chat ; https://zoan.space/llm-verification/confidential-ai.html (accessed 2026-12-07)
 - Ahrefs API: site-explorer-metrics, domain-rating, paid-pages (usewisp.io, maple.ai, confer.to, privatemode.ai); keywords-explorer-overview (US) - pulled 2026-12-07
-- Frameworks: see `references/sources.md`
+- Frameworks: see `references/sources.md` (v1.2 adds Google's generative-AI guide and Search Console reports, MKT1 invisibility, Gamma's creator fit test)
+- Readiness re-run: `scripts/ai_readiness_check.py https://usewisp.io --pages 4` on 2026-12-14

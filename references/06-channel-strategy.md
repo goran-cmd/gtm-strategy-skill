@@ -19,7 +19,7 @@ Sources: Wes Bush / ProductLed (https://productled.com/); Kyle Poyar, Growth Unh
 - Model <-> Market: does the revenue model fit how the market wants to buy?
 
 ## Bullseye framework (Traction)
-Source: Gabriel Weinberg & Justin Mares, *Traction* (https://www.penguinrandomhouse.com/books/319121/traction-by-gabriel-weinberg-and-justin-mares/); overview by the author: https://medium.com/@yegg/the-bullseye-framework-for-getting-traction-ef49d05bfd7e
+Source: Gabriel Weinberg & Justin Mares, *Traction* (https://www.penguinrandomhouse.com/books/319121/traction-by-gabriel-weinberg-and-justin-mares/).
 
 19 channels: viral marketing, PR, unconventional PR, search engine marketing, social & display ads, offline ads, SEO, content marketing, email marketing, engineering as marketing, targeting blogs, business development, sales, affiliate programs, existing platforms, trade shows, offline events, speaking engagements, community building. **Add for 2026:** AEO/GEO (AI-assistant visibility), creator/influencer partnerships, marketplaces/app stores and agent/plugin ecosystems (often under "existing platforms").
 
@@ -52,6 +52,22 @@ For each viable model (PLG, sales-led, partner-led, hybrid, marketing-led, local
 - **Rented**: social platforms, marketplaces, app stores, ad platforms (reach but algorithm risk)
 - **Borrowed**: partners' audiences, press, podcasts, creators, communities, integrations, listicles (credibility transfer)
 Inventory what the client already has in each bucket (audience sizes) before choosing launch channels; launches fail when borrowed/rented reach is planned with no owned base to capture it.
+
+## Creator and influencer tests
+Source: Kristin Fracchia, "Inside Gamma's creator playbook", Growth Unhinged, 2026-12-09 (https://www.growthunhinged.com/p/gamma-creator-playbook). Gamma's signup mix and conversion rates are that company's report. Do not paste them into a client forecast.
+
+Run a paid creator test only when most of these are true: the product shows a result in a short video without exposing customer data or breaking advertising rules (clinics: patient outcomes are not ad creative); a stranger can try or buy immediately; more than one niche can tell a true story; the team can live with fuzzy attribution.
+
+Three jobs, mixed later if the test works: professional creators (credibility with their own audience), high-volume UGC-style clips, and real customers (authenticity, with written permission). Volume comes after one honest demo works.
+
+Before spending:
+1. Add a required "how did you hear about us?" at signup, checkout or booking. Randomize the options, list each platform separately, include free text, and store the answer through to revenue. Tracked links alone undercount, and a link in the post can hurt reach.
+2. Triangulate the survey with last-touch traffic. Write down the crediting rule (for example, which survey answers count as creators) and label it Assumed.
+3. Judge a cohort (month, platform or market) on paying customers or booked visits, not on one post's views. Search and assistant traffic usually convert at a higher rate because intent is higher; creators sit earlier in the journey.
+4. Start on one or two platforms where the beachhead already spends time, with people who specialise in that platform. Refresh the roster when the same faces stop working.
+5. Set the kill date up front. The channel fades when the spend stops.
+
+Creator video is also raw material other assistants can cite, especially YouTube. That side effect does not justify the channel when the fit test fails.
 
 ## Portfolio logic
 Treat channels as a portfolio: assets that compound (SEO/AEO content, email list, community, reviews) vs. spikes (launches, promos). Prefer one asset with many returns (one cornerstone piece -> search, outreach, email, social, talk). Every move names its mechanism and leading indicator; unmeasurable moves are experiments with a kill criterion.

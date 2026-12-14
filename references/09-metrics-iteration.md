@@ -21,7 +21,7 @@ Use Winning by Design's bowtie thinking (https://winningbydesign.com/): acquisit
 Use `templates/metrics-dashboard.md` / `.csv`. Columns: metric, definition, source, owner, baseline, 30/60/90-day target, frequency, current, status.
 
 ## AI-search metrics
-Share of AI voice (prompt panel), AI referral sessions + conversions (GA4 channel group), branded search trend (GSC), citations gained (listicles/reviews/Reddit/YouTube).
+Stable prompt panel: cited / mentioned / recommended, with sample size. Search Console Generative AI clicks, impressions, CTR and (where the Insights card exists) query-group impression share. GA4 Generative AI report for Google, plus a separate channel group for chatgpt.com, perplexity.ai, claude.ai and the other assistants. Branded search and "how did you hear about us?". Do not add AI clicks on top of Web clicks. Details and the subtraction caveat: `07-seo-geo-aeo.md`.
 
 ## Cadence
 - **Weekly (15-30 min)**: KPI check, experiment status, blockers.

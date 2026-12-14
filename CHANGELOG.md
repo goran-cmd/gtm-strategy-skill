@@ -1,5 +1,27 @@
 # Changelog
 
+## v1.2 - 2026-12-14
+Weekly review of sources published since v1.1, plus GitHub skills pushed or missed in that pass. Ideas are adapted in our own words and credited in `references/sources.md`. The usewisp.io example was re-checked against the live site on this date; the v1.1 motion and beachhead still hold.
+
+**Added**
+- Positioning: for each product line, name who sees the product and who chooses it (inside another product, someone else or an agent chooses, unknown category, commodity, or the user sees and chooses). Canvas field added. Source: Emily Kramer, MKT1, 2026-12-09.
+- Discovery: mine lawful existing call recordings before booking new interviews. Clinical consultations stay out.
+- Channels: a creator/influencer fit test and a measurement setup (required "how did you hear about us?", cohorts, kill date) before any spend. Source: Kristin Fracchia on Gamma, Growth Unhinged, 2026-12-09. Gamma's rates are not a benchmark.
+- Search: Google's generative-AI guide (updated 2026-12-02) and the 2026-12-01 Search Console reports (clicks, CTR, query groups, impression share). Measurement now uses those reports, the linked GA4 report, and a stable prompt panel that separates cited / mentioned / recommended. Kevin Indig's 2026-12-07 reading note (do not subtract AI clicks from Web clicks on country or device rows) is included as a method, not as targets.
+- AI-search judgment: fan-out is covered as sections on a few strong pages; a URL per query variant is called out as scaled-content risk; llms.txt is explicitly not a Google signal; crawlers are decided by purpose; a self-ranked "best X" page is not treated as a recommendation strategy.
+
+**Changed**
+- usewisp.io example: v1.2 sanity check. Embed is "inside another product"; Teams is chosen by security/IT; a paid creator program fails the fit test for the lawyer beachhead; readiness facts from 2026-12-07 still held on 2026-12-14; Search Console AI metrics stay a Gap.
+
+**Fixed**
+- Removed the Medium URL for Weinberg's Bullseye overview. It returns HTTP 403. The Penguin Random House page for *Traction* remains the citation.
+- README names `evals/evals.json`, `evals/triggers.json` and `evals/dry-run-report-v1.1.md`, so `scripts/validate_skill.py` no longer warns that those files are unreferenced.
+
+**Rejected on purpose**
+- Vendor citation-share statistics and the GEO paper's method percentages as client tactics.
+- `/pricing.md`, OKF bundles, and tool lists from marketingskills.
+- BOM Growth's sales-ops skill catalog and Afeez Adebayo's go-to-market skill (CC BY 4.0): read, overlapped what v1.1 already does, nothing adopted.
+
 ## v1.1 - 2026-12-07
 Review of existing GitHub skills (see `references/sources.md`, "Prior art") and a dry run against usewisp.io, a Serbian clinic scenario and a WooCommerce shop. Ideas were adapted in our own words; all reviewed repos with copied-text risk are MIT/Apache-2.0 and are credited.
 

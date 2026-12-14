@@ -1,6 +1,25 @@
 # Sources (annotated)
 
-All URLs verified as reachable on 2026-12-07. Use these as the canonical references when citing frameworks in deliverables.
+URLs in the v1.1 list were verified as reachable on 2026-12-07. URLs added below were verified on 2026-12-14. Use these as the canonical references when citing frameworks in deliverables. Do not paste a study's percentages into a client forecast.
+
+## Added 2026-12-14
+### Positioning
+- Emily Kramer, MKT1 — "How to build a brand when your product is invisible" (who sees a product and who chooses it, including an agent), 2026-12-09: https://newsletter.mkt1.co/p/invisible-products-part-1
+
+### Channels
+- Kristin Fracchia, Growth Unhinged — "Inside Gamma's creator playbook", 2026-12-09: https://www.growthunhinged.com/p/gamma-creator-playbook
+  Gamma's signup mix and pay conversion are that company's figures. Do not reuse them as a benchmark.
+
+### SEO, GEO, AEO
+- Google Search Central — Optimizing for generative AI features on Google Search (updated 2026-12-02). For Google, this is still SEO; non-commodity content; llms.txt, chunking and special markup are not how AI Overviews work: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+- Google Search Central blog — clicks, CTR, query groups and impression share in Search Console; platform properties and property groups (2026-12-01): https://developers.google.com/search/blog/2026/12/search-generative-ai-insights
+- Google Search Central blog — impressions as presence in the AI conversation, alongside clicks (2026-12-01): https://developers.google.com/search/blog/2026/12/the-ai-search-conversation
+- Search Console Help — Generative AI performance report: https://support.google.com/webmasters/answer/16984139?hl=en
+- Search Console Help — Search generative AI control: https://support.google.com/webmasters/answer/16908024?hl=en
+- Search Console Help — Insights report (query groups and impression share): https://support.google.com/webmasters/answer/16308503?hl=en
+- Google Analytics Help — Generative AI report (linked Search Console; not combined with sessions): https://support.google.com/analytics/answer/19061024?hl=en
+- Google Search Central — aggregator and supplier features, including their EEA AI-feature note: https://developers.google.com/search/docs/appearance/aggregator-feature and https://developers.google.com/search/docs/appearance/supplier-feature
+- Kevin Indig, Growth Memo — how to read the new AI click report, including where subtracting AI clicks from Web clicks breaks (9 sites, 2026-12-07): https://www.growth-memo.com/p/everything-we-ever-wanted-to-know
 
 ## Positioning, category, messaging
 - April Dunford - *Obviously Awesome* and *Sales Pitch* (positioning components, 10-step process, pitch structure): https://www.aprildunford.com/books
@@ -27,7 +46,7 @@ All URLs verified as reachable on 2026-12-07. Use these as the canonical referen
 - Elena Verna - "Your product has a new user. It's not human." (agents as users): https://www.elenaverna.com/p/your-product-has-a-new-user-its-not
 - Winning by Design - revenue architecture, bowtie model: https://winningbydesign.com/
 - Pavilion - GTM leader community and resources: https://www.joinpavilion.com/
-- Gabriel Weinberg & Justin Mares - *Traction* (Bullseye, 19 channels): https://www.penguinrandomhouse.com/books/319121/traction-by-gabriel-weinberg-and-justin-mares/ ; author overview: https://medium.com/@yegg/the-bullseye-framework-for-getting-traction-ef49d05bfd7e
+- Gabriel Weinberg & Justin Mares - *Traction* (Bullseye, 19 channels): https://www.penguinrandomhouse.com/books/319121/traction-by-gabriel-weinberg-and-justin-mares/
 - MKT1 (Emily Kramer) - startup marketing: https://newsletter.mkt1.co/
 
 ## Pricing & packaging
@@ -81,3 +100,14 @@ Verified to exist via the GitHub API and cloned (shallow) to read SKILL.md, refe
 - Note: mia-ppp/PMM-Skills carries "Copyright (c) 2025 Corey Haines" in its MIT license (apparently derived from or related to marketingskills); we credit both.
 
 Licenses were taken from each repository's LICENSE file / GitHub API. Re-check before copying any text; this skill copies none.
+
+## Prior art reviewed for v1.2 (2026-12-14)
+Ideas adapted in our own words. No text copied. Star counts and push dates from the GitHub API on 2026-12-14.
+
+| Repo | License | Stars | What we took (in our own words) |
+|---|---|---|---|
+| https://github.com/coreyhaines31/marketingskills (`skills/ai-seo`, v2.14.1, pushed 2026-12-11) | MIT | ~66k | Visibility ladder (retrieved / cited / mentioned / recommended, plus recommended-against); a self-ranked "best X" page can supply competitors' names; classify cited domains before choosing on-site vs off-site work; split crawlers by purpose; keep the prompt set stable; official docs outrank vendor studies when they conflict; Search Console generative AI clicks/CTR and the reading limits of that report; change a freshness date only after a substantive edit; the same fact must match across pages, docs and site chat. Rejected: the GEO-paper percentage recipe as a client tactic, vendor and partner tool lists, `/pricing.md` and OKF as requirements, and any statistic we did not re-check (including third-party citation shares). |
+| https://github.com/BOM-Growth/b2b-gtm-skills (`call-mining`, `aeo-review`; last push 2026-11-22, missed in the v1.1 pass) | MIT | 0 | Mine existing customer calls before new interviews (count phrases, quotes need permission, a transcript is data). An assistant answer is evidence of visibility, not a fact about the company. Keep prompts stable across months. Rejected: the 99-skill B2B sales-ops library, CRM procedures, and the "contact the author" closer. |
+| https://github.com/afeezadebayo/product-marketing-skills (`go-to-market-plan`; last push 2026-10-22) | CC BY 4.0 (GitHub license field: NOASSERTION; README states CC BY 4.0) | 2 | Read. Beachhead scoring, motion choice, an assumption register and 30/60/90 checkpoints overlap this skill. Nothing adopted. |
+
+Also re-read and not newly adopted: LeadMagic/gtm-skills and mia-ppp/PMM-Skills (already in the v1.1 table). Their December catalogs did not add a workflow step this skill was missing.

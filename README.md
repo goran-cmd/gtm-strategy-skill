@@ -13,7 +13,7 @@ gtm-strategy-skill/
 ├── references/              # 14 detailed frameworks + sources, loaded on demand
 ├── templates/               # intake (SR/EN), client context, strategy doc, positioning canvas, competitor matrix, 90-day plan, metrics dashboard (MD + CSV), experiment & retro log
 ├── scripts/                 # ai_readiness_check.py (site/AI-crawler facts), validate_skill.py (self-check)
-├── evals/                   # test cases with assertions, trigger tests, dry-run report
+├── evals/                   # evals.json, triggers.json, dry-run-report-v1.1.md
 └── examples/
     ├── usewisp-gtm-strategy.md       # full worked example (Wisp, usewisp.io)
     └── serbian-scenarios-mini.md     # clinic + web shop, condensed, Serbian
